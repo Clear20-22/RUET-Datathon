@@ -1,0 +1,5 @@
+file,acc,n
+val_q25vl7b.csv,0.5349,301
+val_q25vl7b_blind.csv,0.2591,301
+val_q3vl4b.csv,0.5515,301
+val_q3vl8b.csv,0.5947,301
