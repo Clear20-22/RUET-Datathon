@@ -34,6 +34,8 @@ Deadline **12 Dec 23:59 Dhaka**. GPU quota refreshes 19 Dec 06:00 (both accounts
 | 7 Dec 06:28 | Gemma-31B fp16 + LoRA-4B+KB + text (PART A + B; = final3) | 0.8235 | 0.819148 |
 | 12 Dec 21:10 | `ruet-final4-gemma`: fine-tuned Gemma alone | 0.8188 | 0.822188 |
 | 12 Dec 23:00 | `ruet-final4`: fine-tuned Gemma + LoRA-4B+KB + text | 0.8389 | **0.847011** |
+| 12 Dec 23:05 | `ruet-final4` robust: fine-tuned Gemma + LoRA-4B+KB, no text | 0.8322 | 0.841438 |
+| 12 Dec 23:05 | `ruet-final4`: fine-tuned Gemma + text | 0.8326 | 0.825227 |
 
 Leaderboard 7 Dec 06:30: 1st 0.874, 18th 0.8197, 20th 0.8105.
 
