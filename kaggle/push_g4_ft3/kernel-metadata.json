@@ -1,0 +1,14 @@
+{
+ "id": "surayajannatmim/ruet-g4-ft-3",
+ "title": "ruet-g4-ft-3",
+ "code_file": "ruet_g4_ft_3.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": false,
+ "competition_sources": ["ruet-cse-fest-2-k-27-datathon"],
+ "dataset_sources": ["surayajannatmim/ruet-wheels-g4", "surayajannatmim/ruet-g4-ft-partial2"],
+ "kernel_sources": [],
+ "model_sources": ["google/gemma-4/transformers/gemma-4-31b-it/1"]
+}

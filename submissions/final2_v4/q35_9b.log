@@ -1,0 +1,205 @@
+loading /kaggle/input/notebooks/jubayerahmedsojib/ruet-weights-q35-9b/Qwen3.5-9B as torch.float16 on 2 GPU(s)
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [11:28<145:15:00, 688.93s/it]Loading weights:   0%|          | 2/760 [11:30<59:57:33, 284.77s/it] Loading weights:  18%|█▊        | 135/760 [11:44<27:21,  2.63s/it]  Loading weights:  19%|█▉        | 147/760 [12:56<30:43,  3.01s/it]Loading weights:  19%|█▉        | 148/760 [13:17<33:06,  3.25s/it]Loading weights:  20%|█▉        | 149/760 [13:18<32:44,  3.21s/it]Loading weights:  20%|██        | 152/760 [13:19<30:18,  2.99s/it]Loading weights:  20%|██        | 153/760 [13:55<41:35,  4.11s/it]Loading weights:  20%|██        | 154/760 [14:00<41:59,  4.16s/it]Loading weights:  22%|██▎       | 171/760 [14:00<19:23,  1.97s/it]Loading weights:  22%|██▎       | 171/760 [14:20<19:23,  1.97s/it]Loading weights:  23%|██▎       | 172/760 [15:06<45:52,  4.68s/it]Loading weights:  23%|██▎       | 173/760 [15:13<47:04,  4.81s/it]Loading weights:  23%|██▎       | 174/760 [15:22<50:12,  5.14s/it]Loading weights:  24%|██▍       | 186/760 [16:05<40:54,  4.28s/it]Loading weights:  25%|██▍       | 187/760 [16:29<52:23,  5.49s/it]Loading weights:  25%|██▍       | 188/760 [16:30<48:55,  5.13s/it]Loading weights:  26%|██▋       | 200/760 [17:52<57:21,  6.15s/it]Loading weights:  26%|██▋       | 201/760 [17:54<54:29,  5.85s/it]Loading weights:  27%|██▋       | 202/760 [18:05<58:29,  6.29s/it]Loading weights:  27%|██▋       | 205/760 [18:07<43:59,  4.76s/it]Loading weights:  27%|██▋       | 206/760 [18:45<1:19:17,  8.59s/it]Loading weights:  27%|██▋       | 207/760 [18:46<1:08:51,  7.47s/it]Loading weights:  29%|██▉       | 224/760 [18:50<16:44,  1.87s/it]  Loading weights:  30%|██▉       | 225/760 [20:02<55:07,  6.18s/it]Loading weights:  30%|██▉       | 226/760 [20:12<57:48,  6.50s/it]Loading weights:  30%|██▉       | 227/760 [20:12<51:56,  5.85s/it]Loading weights:  31%|███▏      | 239/760 [20:49<35:22,  4.07s/it]Loading weights:  32%|███▏      | 240/760 [21:28<56:46,  6.55s/it]Loading weights:  32%|███▏      | 241/760 [21:38<59:21,  6.86s/it]Loading weights:  33%|███▎      | 253/760 [22:24<42:04,  4.98s/it]Loading weights:  33%|███▎      | 254/760 [22:27<40:56,  4.86s/it]Loading weights:  34%|███▎      | 255/760 [22:46<51:40,  6.14s/it]Loading weights:  34%|███▍      | 258/760 [22:49<39:40,  4.74s/it]Loading weights:  34%|███▍      | 259/760 [23:27<1:10:58,  8.50s/it]Loading weights:  34%|███▍      | 260/760 [23:35<1:10:13,  8.43s/it]Loading weights:  35%|███▌      | 266/760 [23:45<39:13,  4.76s/it]  Loading weights:  36%|███▌      | 274/760 [23:55<23:56,  2.96s/it]Loading weights:  37%|███▋      | 278/760 [24:48<45:45,  5.70s/it]Loading weights:  37%|███▋      | 279/760 [24:53<45:13,  5.64s/it]Loading weights:  37%|███▋      | 280/760 [24:53<40:22,  5.05s/it]Loading weights:  38%|███▊      | 292/760 [24:54<13:44,  1.76s/it]Loading weights:  38%|███▊      | 292/760 [25:10<13:44,  1.76s/it]Loading weights:  39%|███▊      | 293/760 [26:04<52:15,  6.71s/it]Loading weights:  39%|███▊      | 294/760 [26:14<54:25,  7.01s/it]Loading weights:  40%|████      | 306/760 [26:48<33:43,  4.46s/it]Loading weights:  41%|████      | 308/760 [27:41<54:47,  7.27s/it]Loading weights:  41%|████      | 311/760 [27:48<46:37,  6.23s/it]Loading weights:  41%|████      | 312/760 [28:06<54:13,  7.26s/it]Loading weights:  42%|████▏     | 319/760 [28:14<31:51,  4.33s/it]Loading weights:  43%|████▎     | 327/760 [28:29<23:27,  3.25s/it]Loading weights:  44%|████▎     | 331/760 [29:39<47:34,  6.65s/it]Loading weights:  44%|████▎     | 332/760 [29:46<47:42,  6.69s/it]Loading weights:  44%|████▍     | 333/760 [29:46<43:03,  6.05s/it]Loading weights:  45%|████▌     | 344/760 [29:49<17:15,  2.49s/it]Loading weights:  45%|████▌     | 345/760 [30:07<25:08,  3.63s/it]Loading weights:  46%|████▌     | 346/760 [30:49<50:11,  7.27s/it]Loading weights:  47%|████▋     | 359/760 [31:00<21:21,  3.20s/it]Loading weights:  47%|████▋     | 360/760 [32:00<46:07,  6.92s/it]Loading weights:  48%|████▊     | 361/760 [32:16<51:11,  7.70s/it]Loading weights:  48%|████▊     | 364/760 [32:17<37:38,  5.70s/it]Loading weights:  48%|████▊     | 365/760 [32:19<34:58,  5.31s/it]Loading weights:  48%|████▊     | 366/760 [32:24<34:18,  5.22s/it]Loading weights:  49%|████▊     | 370/760 [32:38<28:53,  4.45s/it]Loading weights:  50%|█████     | 380/760 [33:01<19:48,  3.13s/it]Loading weights:  51%|█████     | 384/760 [33:19<21:57,  3.50s/it]Loading weights:  51%|█████     | 385/760 [33:59<40:55,  6.55s/it]Loading weights:  51%|█████     | 386/760 [34:13<45:55,  7.37s/it]Loading weights:  52%|█████▏    | 398/760 [35:04<32:13,  5.34s/it]Loading weights:  52%|█████▎    | 399/760 [35:06<30:47,  5.12s/it]Loading weights:  53%|█████▎    | 400/760 [35:14<32:35,  5.43s/it]Loading weights:  54%|█████▍    | 409/760 [35:17<15:23,  2.63s/it]Loading weights:  54%|█████▍    | 411/760 [35:18<13:41,  2.35s/it]Loading weights:  54%|█████▍    | 412/760 [36:36<54:55,  9.47s/it]Loading weights:  54%|█████▍    | 413/760 [36:50<58:29, 10.11s/it]Loading weights:  54%|█████▍    | 414/760 [36:54<53:12,  9.23s/it]Loading weights:  55%|█████▍    | 417/760 [36:57<34:00,  5.95s/it]Loading weights:  55%|█████▌    | 418/760 [37:34<1:01:37, 10.81s/it]Loading weights:  55%|█████▌    | 419/760 [37:38<54:08,  9.53s/it]  Loading weights:  63%|██████▎   | 481/760 [37:41<02:50,  1.63it/s]Loading weights:  64%|██████▎   | 483/760 [37:43<02:55,  1.58it/s]Loading weights:  65%|██████▍   | 491/760 [37:45<02:26,  1.83it/s]Loading weights:  65%|██████▍   | 493/760 [37:48<02:47,  1.59it/s]Loading weights:  65%|██████▌   | 495/760 [37:49<02:43,  1.62it/s]Loading weights:  66%|██████▌   | 503/760 [37:52<02:12,  1.93it/s]Loading weights:  66%|██████▋   | 505/760 [37:54<02:32,  1.68it/s]Loading weights:  67%|██████▋   | 507/760 [37:57<02:45,  1.53it/s]Loading weights:  68%|██████▊   | 515/760 [37:59<01:59,  2.05it/s]Loading weights:  68%|██████▊   | 517/760 [38:01<02:15,  1.80it/s]Loading weights:  68%|██████▊   | 519/760 [38:03<02:39,  1.51it/s]Loading weights:  69%|██████▉   | 527/760 [38:05<01:52,  2.07it/s]Loading weights:  70%|██████▉   | 529/760 [38:08<02:22,  1.62it/s]Loading weights:  70%|██████▉   | 531/760 [38:09<02:19,  1.64it/s]Loading weights:  71%|███████   | 539/760 [38:13<01:56,  1.90it/s]Loading weights:  71%|███████   | 541/760 [38:15<02:12,  1.65it/s]Loading weights:  71%|███████▏  | 543/760 [38:17<02:27,  1.47it/s]Loading weights:  72%|███████▎  | 551/760 [38:20<01:42,  2.04it/s]Loading weights:  73%|███████▎  | 553/760 [38:22<02:02,  1.69it/s]Loading weights:  73%|███████▎  | 555/760 [38:24<02:15,  1.51it/s]Loading weights:  74%|███████▍  | 563/760 [38:26<01:36,  2.04it/s]Loading weights:  74%|███████▍  | 565/760 [38:29<02:03,  1.59it/s]Loading weights:  75%|███████▍  | 567/760 [38:31<02:05,  1.53it/s]Loading weights:  76%|███████▌  | 575/760 [38:34<01:32,  1.99it/s]Loading weights:  76%|███████▌  | 577/760 [38:36<01:52,  1.62it/s]Loading weights:  76%|███████▌  | 579/760 [38:38<02:03,  1.46it/s]Loading weights:  77%|███████▋  | 587/760 [38:40<01:24,  2.05it/s]Loading weights:  78%|███████▊  | 589/760 [38:43<01:41,  1.68it/s]Loading weights:  78%|███████▊  | 591/760 [38:45<01:49,  1.54it/s]Loading weights:  79%|███████▉  | 599/760 [38:47<01:17,  2.07it/s]Loading weights:  79%|███████▉  | 601/760 [38:50<01:35,  1.67it/s]Loading weights:  79%|███████▉  | 603/760 [38:51<01:38,  1.60it/s]Loading weights:  80%|████████  | 611/760 [38:54<01:12,  2.04it/s]Loading weights:  81%|████████  | 613/760 [38:57<01:35,  1.55it/s]Loading weights:  81%|████████  | 615/760 [38:59<01:40,  1.44it/s]Loading weights:  82%|████████▏ | 623/760 [39:02<01:12,  1.90it/s]Loading weights:  82%|████████▏ | 625/760 [39:04<01:22,  1.63it/s]Loading weights:  82%|████████▎ | 627/760 [39:06<01:29,  1.49it/s]Loading weights:  84%|████████▎ | 635/760 [39:08<01:02,  2.00it/s]Loading weights:  84%|████████▍ | 637/760 [39:11<01:15,  1.62it/s]Loading weights:  84%|████████▍ | 639/760 [39:13<01:18,  1.55it/s]Loading weights:  85%|████████▌ | 647/760 [39:15<00:54,  2.06it/s]Loading weights:  85%|████████▌ | 649/760 [39:18<01:08,  1.63it/s]Loading weights:  86%|████████▌ | 651/760 [39:19<01:07,  1.62it/s]Loading weights:  87%|████████▋ | 659/760 [39:23<00:52,  1.91it/s]Loading weights:  87%|████████▋ | 661/760 [39:24<00:57,  1.72it/s]Loading weights:  87%|████████▋ | 663/760 [39:26<01:01,  1.57it/s]Loading weights:  88%|████████▊ | 671/760 [39:29<00:42,  2.09it/s]Loading weights:  89%|████████▊ | 673/760 [39:31<00:49,  1.76it/s]Loading weights:  89%|████████▉ | 675/760 [39:33<00:54,  1.56it/s]Loading weights:  90%|████████▉ | 683/760 [39:35<00:36,  2.12it/s]Loading weights:  90%|█████████ | 685/760 [39:38<00:46,  1.63it/s]Loading weights:  90%|█████████ | 687/760 [39:39<00:45,  1.59it/s]Loading weights:  91%|█████████▏| 695/760 [39:42<00:31,  2.09it/s]Loading weights:  92%|█████████▏| 697/760 [39:44<00:36,  1.75it/s]Loading weights:  92%|█████████▏| 699/760 [39:46<00:38,  1.60it/s]Loading weights:  93%|█████████▎| 707/760 [39:48<00:24,  2.20it/s]Loading weights:  93%|█████████▎| 709/760 [39:51<00:28,  1.77it/s]Loading weights:  94%|█████████▎| 711/760 [39:53<00:30,  1.59it/s]Loading weights:  95%|█████████▍| 719/760 [39:55<00:19,  2.13it/s]Loading weights:  95%|█████████▍| 721/760 [39:57<00:22,  1.76it/s]Loading weights:  95%|█████████▌| 723/760 [39:59<00:23,  1.61it/s]Loading weights:  96%|█████████▌| 731/760 [40:02<00:13,  2.13it/s]Loading weights:  96%|█████████▋| 733/760 [40:04<00:16,  1.67it/s]Loading weights:  97%|█████████▋| 735/760 [40:06<00:15,  1.63it/s]Loading weights:  98%|█████████▊| 743/760 [40:09<00:08,  1.96it/s]Loading weights:  98%|█████████▊| 745/760 [40:11<00:08,  1.71it/s]Loading weights:  98%|█████████▊| 747/760 [40:13<00:08,  1.55it/s]Loading weights:  99%|█████████▉| 753/760 [40:29<00:10,  1.51s/it]Loading weights: 100%|██████████| 760/760 [40:29<00:00,  3.20s/it]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+25/3947  2.01s/q  eta 131.3 min  gpu0 0% 10.0/15G 75C | gpu1 100% 9.2/15G 71C
+50/3947  1.76s/q  eta 114.4 min  gpu0 0% 10.1/15G 76C | gpu1 87% 9.2/15G 72C
+75/3947  1.66s/q  eta 107.2 min  gpu0 0% 10.1/15G 77C | gpu1 100% 9.2/15G 72C
+100/3947  1.61s/q  eta 102.9 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 70C
+125/3947  1.58s/q  eta 100.4 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 71C
+150/3947  1.55s/q  eta 98.4 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+175/3947  1.55s/q  eta 97.2 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 70C
+200/3947  1.54s/q  eta 96.1 min  gpu0 0% 10.4/15G 76C | gpu1 97% 9.5/15G 70C
+225/3947  1.53s/q  eta 94.8 min  gpu0 0% 10.4/15G 76C | gpu1 96% 9.5/15G 70C
+250/3947  1.53s/q  eta 94.3 min  gpu0 0% 10.4/15G 76C | gpu1 86% 9.5/15G 70C
+275/3947  1.53s/q  eta 93.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+300/3947  1.53s/q  eta 93.1 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+325/3947  1.54s/q  eta 92.8 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+350/3947  1.53s/q  eta 91.6 min  gpu0 0% 10.4/15G 77C | gpu1 99% 9.5/15G 70C
+375/3947  1.53s/q  eta 90.8 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 70C
+400/3947  1.52s/q  eta 89.8 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+425/3947  1.52s/q  eta 89.1 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+450/3947  1.52s/q  eta 88.5 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+475/3947  1.52s/q  eta 88.1 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C
+500/3947  1.52s/q  eta 87.5 min  gpu0 0% 10.4/15G 76C | gpu1 85% 9.5/15G 69C
+525/3947  1.52s/q  eta 86.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+550/3947  1.52s/q  eta 86.1 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C
+575/3947  1.52s/q  eta 85.4 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+600/3947  1.52s/q  eta 84.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+625/3947  1.52s/q  eta 84.3 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 69C
+650/3947  1.52s/q  eta 83.6 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+675/3947  1.52s/q  eta 82.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+700/3947  1.52s/q  eta 82.5 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+725/3947  1.52s/q  eta 81.8 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 70C
+750/3947  1.52s/q  eta 81.2 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C
+775/3947  1.52s/q  eta 80.6 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 69C
+800/3947  1.53s/q  eta 80.0 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+825/3947  1.53s/q  eta 79.4 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C
+850/3947  1.53s/q  eta 78.8 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C
+875/3947  1.53s/q  eta 78.2 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+900/3947  1.53s/q  eta 77.5 min  gpu0 0% 10.4/15G 77C | gpu1 86% 9.5/15G 69C
+925/3947  1.53s/q  eta 76.9 min  gpu0 0% 10.4/15G 76C | gpu1 85% 9.5/15G 69C
+950/3947  1.53s/q  eta 76.3 min  gpu0 0% 10.4/15G 77C | gpu1 20% 9.5/15G 69C
+975/3947  1.53s/q  eta 75.6 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+1000/3947  1.53s/q  eta 75.0 min  gpu0 0% 10.4/15G 76C | gpu1 95% 9.5/15G 69C
+1025/3947  1.53s/q  eta 74.5 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C
+1050/3947  1.53s/q  eta 73.9 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 69C
+1075/3947  1.53s/q  eta 73.2 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C
+1100/3947  1.53s/q  eta 72.6 min  gpu0 0% 10.5/15G 76C | gpu1 99% 9.6/15G 70C
+1125/3947  1.53s/q  eta 71.9 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+1150/3947  1.53s/q  eta 71.3 min  gpu0 0% 10.5/15G 76C | gpu1 92% 9.6/15G 70C
+1175/3947  1.53s/q  eta 70.7 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+1200/3947  1.53s/q  eta 70.1 min  gpu0 0% 10.5/15G 76C | gpu1 99% 9.6/15G 69C
+1225/3947  1.53s/q  eta 69.4 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C
+1250/3947  1.53s/q  eta 68.7 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 69C
+1275/3947  1.53s/q  eta 68.0 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C
+1300/3947  1.53s/q  eta 67.4 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 69C
+1325/3947  1.53s/q  eta 66.6 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+1350/3947  1.53s/q  eta 66.0 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+1375/3947  1.53s/q  eta 65.4 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C
+1400/3947  1.53s/q  eta 64.7 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1425/3947  1.52s/q  eta 64.1 min  gpu0 0% 10.7/15G 76C | gpu1 80% 9.8/15G 69C
+1450/3947  1.52s/q  eta 63.3 min  gpu0 0% 10.7/15G 76C | gpu1 97% 9.8/15G 69C
+1475/3947  1.52s/q  eta 62.7 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1500/3947  1.52s/q  eta 62.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1525/3947  1.52s/q  eta 61.4 min  gpu0 0% 10.7/15G 77C | gpu1 83% 9.8/15G 70C
+1550/3947  1.52s/q  eta 60.8 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1575/3947  1.52s/q  eta 60.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1600/3947  1.52s/q  eta 59.6 min  gpu0 0% 10.7/15G 75C | gpu1 100% 9.8/15G 69C
+1625/3947  1.53s/q  eta 59.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1650/3947  1.53s/q  eta 58.5 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1675/3947  1.53s/q  eta 57.8 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+1700/3947  1.53s/q  eta 57.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1725/3947  1.52s/q  eta 56.5 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+1750/3947  1.52s/q  eta 55.8 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1775/3947  1.52s/q  eta 55.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+1800/3947  1.52s/q  eta 54.5 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+1825/3947  1.52s/q  eta 53.9 min  gpu0 0% 10.7/15G 76C | gpu1 99% 9.8/15G 69C
+1850/3947  1.52s/q  eta 53.2 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+1875/3947  1.52s/q  eta 52.6 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1900/3947  1.52s/q  eta 52.0 min  gpu0 0% 10.7/15G 77C | gpu1 99% 9.8/15G 70C
+1925/3947  1.52s/q  eta 51.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+1950/3947  1.52s/q  eta 50.7 min  gpu0 0% 10.7/15G 76C | gpu1 86% 9.8/15G 69C
+1975/3947  1.52s/q  eta 50.1 min  gpu0 75% 10.7/15G 76C | gpu1 78% 9.8/15G 69C
+2000/3947  1.52s/q  eta 49.5 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+/usr/local/lib/python3.13/dist-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+2025/3947  1.52s/q  eta 48.8 min  gpu0 0% 10.7/15G 77C | gpu1 99% 9.8/15G 70C
+2050/3947  1.52s/q  eta 48.1 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+2075/3947  1.52s/q  eta 47.5 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+2100/3947  1.52s/q  eta 46.8 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2125/3947  1.52s/q  eta 46.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2150/3947  1.52s/q  eta 45.5 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2175/3947  1.52s/q  eta 44.9 min  gpu0 0% 10.7/15G 76C | gpu1 94% 9.8/15G 70C
+2200/3947  1.52s/q  eta 44.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2225/3947  1.52s/q  eta 43.6 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+2250/3947  1.52s/q  eta 43.0 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+2275/3947  1.52s/q  eta 42.3 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2300/3947  1.52s/q  eta 41.6 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+2325/3947  1.52s/q  eta 41.0 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2350/3947  1.52s/q  eta 40.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2375/3947  1.52s/q  eta 39.8 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2400/3947  1.52s/q  eta 39.1 min  gpu0 0% 10.7/15G 76C | gpu1 61% 9.8/15G 70C
+2425/3947  1.52s/q  eta 38.5 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2450/3947  1.52s/q  eta 37.8 min  gpu0 39% 10.7/15G 77C | gpu1 99% 9.8/15G 70C
+2475/3947  1.52s/q  eta 37.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+2500/3947  1.52s/q  eta 36.6 min  gpu0 0% 10.7/15G 76C | gpu1 86% 9.8/15G 69C
+2525/3947  1.52s/q  eta 36.0 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+2550/3947  1.52s/q  eta 35.3 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2575/3947  1.52s/q  eta 34.7 min  gpu0 0% 10.7/15G 77C | gpu1 87% 9.8/15G 70C
+2600/3947  1.52s/q  eta 34.1 min  gpu0 0% 10.7/15G 76C | gpu1 92% 9.8/15G 70C
+2625/3947  1.52s/q  eta 33.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+2650/3947  1.52s/q  eta 32.8 min  gpu0 0% 10.7/15G 76C | gpu1 93% 9.8/15G 69C
+2675/3947  1.52s/q  eta 32.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2700/3947  1.52s/q  eta 31.5 min  gpu0 0% 10.7/15G 76C | gpu1 99% 9.8/15G 69C
+2725/3947  1.51s/q  eta 30.9 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2750/3947  1.51s/q  eta 30.2 min  gpu0 0% 10.7/15G 76C | gpu1 91% 9.8/15G 69C
+2775/3947  1.51s/q  eta 29.6 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+2800/3947  1.52s/q  eta 29.0 min  gpu0 0% 10.7/15G 76C | gpu1 99% 9.8/15G 69C
+2825/3947  1.52s/q  eta 28.3 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C
+2850/3947  1.52s/q  eta 27.7 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2875/3947  1.52s/q  eta 27.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2900/3947  1.52s/q  eta 26.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2925/3947  1.52s/q  eta 25.8 min  gpu0 0% 10.7/15G 76C | gpu1 99% 9.8/15G 70C
+2950/3947  1.52s/q  eta 25.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+2975/3947  1.52s/q  eta 24.6 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C
+3000/3947  1.51s/q  eta 23.9 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C
+3025/3947  1.51s/q  eta 23.3 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C
+3050/3947  1.52s/q  eta 22.7 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C
+3075/3947  1.52s/q  eta 22.0 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3100/3947  1.51s/q  eta 21.4 min  gpu0 0% 10.8/15G 76C | gpu1 99% 10.0/15G 70C
+3125/3947  1.52s/q  eta 20.8 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C
+3150/3947  1.51s/q  eta 20.1 min  gpu0 29% 10.8/15G 77C | gpu1 99% 10.0/15G 69C
+3175/3947  1.52s/q  eta 19.5 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 70C
+3200/3947  1.52s/q  eta 18.9 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3225/3947  1.52s/q  eta 18.2 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3250/3947  1.52s/q  eta 17.6 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 69C
+3275/3947  1.51s/q  eta 17.0 min  gpu0 13% 10.8/15G 76C | gpu1 99% 10.0/15G 69C
+3300/3947  1.51s/q  eta 16.3 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3325/3947  1.51s/q  eta 15.7 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3350/3947  1.51s/q  eta 15.1 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3375/3947  1.51s/q  eta 14.4 min  gpu0 0% 10.8/15G 75C | gpu1 100% 10.0/15G 69C
+3400/3947  1.51s/q  eta 13.8 min  gpu0 0% 10.8/15G 76C | gpu1 99% 10.0/15G 70C
+3425/3947  1.51s/q  eta 13.2 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3450/3947  1.51s/q  eta 12.5 min  gpu0 0% 10.8/15G 76C | gpu1 88% 10.0/15G 69C
+3475/3947  1.51s/q  eta 11.9 min  gpu0 0% 10.8/15G 77C | gpu1 89% 10.0/15G 70C
+3500/3947  1.51s/q  eta 11.3 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3525/3947  1.51s/q  eta 10.6 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3550/3947  1.52s/q  eta 10.0 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C
+3575/3947  1.51s/q  eta 9.4 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3600/3947  1.51s/q  eta 8.8 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3625/3947  1.52s/q  eta 8.1 min  gpu0 0% 10.8/15G 76C | gpu1 96% 10.0/15G 69C
+3650/3947  1.52s/q  eta 7.5 min  gpu0 0% 10.8/15G 76C | gpu1 89% 10.0/15G 70C
+3675/3947  1.51s/q  eta 6.9 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3700/3947  1.51s/q  eta 6.2 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3725/3947  1.51s/q  eta 5.6 min  gpu0 0% 10.8/15G 77C | gpu1 99% 10.0/15G 69C
+3750/3947  1.52s/q  eta 5.0 min  gpu0 0% 10.8/15G 76C | gpu1 98% 10.0/15G 69C
+3775/3947  1.52s/q  eta 4.3 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3800/3947  1.52s/q  eta 3.7 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 69C
+3825/3947  1.52s/q  eta 3.1 min  gpu0 0% 10.8/15G 75C | gpu1 91% 10.0/15G 69C
+3850/3947  1.52s/q  eta 2.4 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 70C
+3875/3947  1.52s/q  eta 1.8 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C
+3900/3947  1.52s/q  eta 1.2 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 70C
+3925/3947  1.52s/q  eta 0.6 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C
+3947/3947  1.52s/q  eta 0.0 min  gpu0 0% 10.8/15G 76C | gpu1 86% 10.0/15G 69C
+loading /kaggle/input/notebooks/jubayerahmedsojib/ruet-weights-q35-9b/Qwen3.5-9B as torch.float16 on 2 GPU(s)
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [04:19<54:46:58, 259.84s/it]Loading weights: 100%|██████████| 760/760 [04:19<00:00,  2.92it/s]  
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+25/596  1.60s/q  eta 15.2 min  gpu0 0% 10.2/15G 79C | gpu1 100% 9.3/15G 74C
+50/596  1.59s/q  eta 14.5 min  gpu0 0% 10.2/15G 76C | gpu1 100% 9.3/15G 70C
+75/596  1.56s/q  eta 13.5 min  gpu0 0% 10.3/15G 76C | gpu1 100% 9.5/15G 71C
+100/596  1.56s/q  eta 12.9 min  gpu0 0% 10.3/15G 76C | gpu1 100% 9.5/15G 70C
+125/596  1.57s/q  eta 12.3 min  gpu0 0% 10.3/15G 77C | gpu1 100% 9.5/15G 70C
+150/596  1.58s/q  eta 11.7 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+175/596  1.58s/q  eta 11.1 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+200/596  1.58s/q  eta 10.4 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C
+225/596  1.56s/q  eta 9.7 min  gpu0 55% 10.5/15G 76C | gpu1 79% 9.6/15G 70C
+250/596  1.57s/q  eta 9.0 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+275/596  1.57s/q  eta 8.4 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+300/596  1.57s/q  eta 7.8 min  gpu0 0% 10.6/15G 77C | gpu1 100% 9.8/15G 69C
+325/596  1.57s/q  eta 7.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+350/596  1.57s/q  eta 6.4 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+375/596  1.57s/q  eta 5.8 min  gpu0 0% 10.6/15G 77C | gpu1 100% 9.8/15G 69C
+400/596  1.57s/q  eta 5.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+425/596  1.56s/q  eta 4.4 min  gpu0 0% 10.6/15G 77C | gpu1 100% 9.8/15G 70C
+450/596  1.56s/q  eta 3.8 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+475/596  1.56s/q  eta 3.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 70C
+500/596  1.56s/q  eta 2.5 min  gpu0 0% 10.6/15G 77C | gpu1 100% 9.8/15G 70C
+525/596  1.56s/q  eta 1.8 min  gpu0 0% 10.6/15G 76C | gpu1 99% 9.8/15G 69C
+550/596  1.56s/q  eta 1.2 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+575/596  1.56s/q  eta 0.5 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C
+596/596  1.57s/q  eta 0.0 min  gpu0 0% 10.6/15G 77C | gpu1 100% 9.8/15G 70C
+
+ACCURACY 0.6980  (n=596)
+           mean  count
+qtype                 
+which     0.697    261
+what      0.756    217
+other     0.634     41
+ocr       0.629     35
+count     0.600     15
+district  0.286     14
+who       0.800     10
+where     0.500      2
+why       0.000      1

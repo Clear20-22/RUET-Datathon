@@ -1,0 +1,13 @@
+{
+ "id": "jubayerahmedsojib/ruet-weights-q35-9b",
+ "title": "ruet-weights-q35-9b",
+ "code_file": "ruet_weights_q35_9b.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "competition_sources": [],
+ "dataset_sources": [],
+ "kernel_sources": []
+}

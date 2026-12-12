@@ -16,6 +16,7 @@ import collections
 import glob
 import re
 import sys
+import unicodedata
 
 import pandas as pd
 
@@ -30,6 +31,14 @@ BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 
 def base_title(t):
     return PAREN.sub(" ", t).strip()
+
+
+ZW = str.maketrans("", "", "\u200c\u200d\u00ad")  # ZWNJ / ZWJ / soft hyphen
+
+
+def norm(t):
+    """Lookup key: Wikipedia writes র‌্যা with ZWNJ, the dataset with ZWJ, so drop joiners and unify Unicode form."""
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", t).translate(ZW)).strip()
 
 
 def build(src_dir, out):
@@ -75,7 +84,7 @@ class KB:
         self.title = df["title"].tolist()
         self.by_base = collections.defaultdict(list)
         for i, b in enumerate(df["base"]):
-            self.by_base[b].append(i)
+            self.by_base[norm(b)].append(i)
 
     def keys(self, opt):
         o = opt.strip()
@@ -86,12 +95,12 @@ class KB:
         return [k for k in dict.fromkeys(ks) if len(k) >= 2]
 
     def best(self, opt, context):
-        cands = {i for k in self.keys(opt) for i in self.by_base.get(k, [])}
+        cands = {i for k in self.keys(opt) for i in self.by_base.get(norm(k), [])}
         if not cands:
             return None
         cg = cgrams(context)
-        main = base_title(opt)  # the option without its "(...)" part is the preferred article name
-        score = lambda i: len(cgrams(self.lead[i][:400]) & cg) + (25 if base_title(self.title[i]) == main else 0)
+        main = norm(base_title(opt))  # the option without its "(...)" part is the preferred article name
+        score = lambda i: len(cgrams(self.lead[i][:400]) & cg) + (25 if norm(base_title(self.title[i])) == main else 0)
         return max(cands, key=score)
 
     def contexts(self, question, options):

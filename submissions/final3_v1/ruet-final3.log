@@ -1,0 +1,236 @@
+[{"stream_name":"stderr","time":8.056220119,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.05626351,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.056270322,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.056274539,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.664402398,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.664435606,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.664441347,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.664445919,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.214300159,"data":"5 wheels: ['accelerate-1.16.0-py3-none-any.whl', 'bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl', 'huggingface_hub-2.6.0-py3-none-any.whl', 'peft-0.21.2-py3-none-any.whl', 'transformers-5.26.0-py3-none-any.whl']\n"}
+,{"stream_name":"stdout","time":51.467289338,"data":"torch 2.11.0+cu130 transformers 5.26.0 bnb 0.50.2 peft 0.21.2 GPUs 2\n"}
+,{"stream_name":"stdout","time":51.467338028,"data":"name, memory.total [MiB]\r\n"}
+,{"stream_name":"stdout","time":51.467344313,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":51.467356342,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":51.590242112,"data":"Writing vlm_score.py\n"}
+,{"stream_name":"stdout","time":51.603820912,"data":"Writing stack.py\n"}
+,{"stream_name":"stdout","time":51.617164014,"data":"Writing kb.py\n"}
+,{"stream_name":"stdout","time":56.810714708,"data":"DATA  /kaggle/input/competitions/ruet-cse-fest-2-k-27-datathon\n"}
+,{"stream_name":"stdout","time":56.810744743,"data":"M4    /kaggle/input/notebooks/surayajannatmim/ruet-weights-q3vl4b/Qwen3-VL-4B-Instruct\n"}
+,{"stream_name":"stdout","time":56.810751831,"data":"A4    /kaggle/input/datasets/surayajannatmim/ruet-final3-inputs/lora_q3vl4b/epoch2\n"}
+,{"stream_name":"stdout","time":56.810757419,"data":"KB    /kaggle/input/datasets/surayajannatmim/ruet-final3-inputs/kb_leads.parquet\n"}
+,{"stream_name":"stdout","time":56.810764333,"data":"SRC   /kaggle/input/models/google/gemma-4/transformers/gemma-4-31b-it/1\n"}
+,{"stream_name":"stdout","time":56.810774821,"data":"g4    /kaggle/input/datasets/surayajannatmim/ruet-final3-inputs/ho_g4.csv\n"}
+,{"stream_name":"stdout","time":56.810778798,"data":"l4kb  /kaggle/input/datasets/surayajannatmim/ruet-final3-inputs/ho_l4kb.csv\n"}
+,{"stream_name":"stdout","time":176.843114924,"data":"[2 min] Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s] || Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":300.354840652,"data":"[4 min] Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s] || Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":420.35447965,"data":"[6 min] Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s] || Loading weights:   0%|          | 0/713 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":543.059461124,"data":"[8 min] Loading weights:  19%|█▉        | 138/713 [07:44\u003c25:30,  2.66s/it] || Loading weights:  19%|█▉        | 138/713 [07:44\u003c25:30,  2.66s/it]\n"}
+,{"stream_name":"stdout","time":662.93108139,"data":"[10 min] Loading weights:  26%|██▌       | 182/713 [09:38\u003c19:09,  2.16s/it] || Loading weights:  26%|██▌       | 187/713 [09:38\u003c11:11,  1.28s/it]\n"}
+,{"stream_name":"stdout","time":716.453386307,"data":"[background] copied 10 Gemma files in 660s\n"}
+,{"stream_name":"stdout","time":782.928516026,"data":"[12 min] Loading weights:  33%|███▎      | 235/713 [11:49\u003c20:27,  2.57s/it] || Loading weights:  33%|███▎      | 235/713 [11:49\u003c20:28,  2.57s/it]\n"}
+,{"stream_name":"stdout","time":902.928516432,"data":"[14 min] Loading weights:  40%|████      | 286/713 [13:41\u003c09:01,  1.27s/it] || Loading weights:  40%|████      | 286/713 [13:41\u003c08:57,  1.26s/it]\n"}
+,{"stream_name":"stdout","time":1022.930279045,"data":"[16 min] Loading weights:  46%|████▋     | 331/713 [15:36\u003c07:52,  1.24s/it] || Loading weights:  46%|████▋     | 330/713 [15:36\u003c10:03,  1.58s/it]\n"}
+,{"stream_name":"stdout","time":1142.931860745,"data":"[18 min] Loading weights:  53%|█████▎    | 375/713 [17:33\u003c07:17,  1.29s/it] || Loading weights:  52%|█████▏    | 374/713 [17:33\u003c09:46,  1.73s/it]\n"}
+,{"stream_name":"stdout","time":1262.934489639,"data":"[20 min] Loading weights:  95%|█████████▌| 678/713 [19:52\u003c00:07,  4.63it/s] || Loading weights:  95%|█████████▌| 678/713 [19:52\u003c00:07,  4.65it/s]\n"}
+,{"stream_name":"stdout","time":1382.94005661,"data":"[22 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1502.940871695,"data":"[24 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1622.944172864,"data":"[26 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1742.949857758,"data":"[28 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1862.950608925,"data":"[30 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1982.95648568,"data":"[32 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2102.973629886,"data":"[34 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2222.964930591,"data":"[36 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2342.967651967,"data":"[38 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2462.974288023,"data":"[40 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2582.975756257,"data":"[42 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2702.982547899,"data":"[44 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2822.985029332,"data":"[46 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2942.986296724,"data":"[48 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3062.992776204,"data":"[50 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3182.998713747,"data":"[52 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3303.00269746,"data":"[54 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3423.013336846,"data":"[56 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3543.019277672,"data":"[58 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3663.022235629,"data":"[60 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3783.027500447,"data":"[62 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3903.039159658,"data":"[64 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4023.040840964,"data":"[66 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4143.046038846,"data":"[68 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4263.055870514,"data":"[70 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4383.060531307,"data":"[72 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4503.06936511,"data":"[74 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4623.073160056,"data":"[76 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4743.079926588,"data":"[78 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4863.088487553,"data":"[80 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4983.095457179,"data":"[82 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":5103.102834383,"data":"[84 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":5223.107176008,"data":"[86 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":5343.111883033,"data":"[88 min] 1974/1974  2.00s/q  eta 0.0 min  gpu0 83% 14.5/15G 77C | gpu1 0% 0.0/15G 57C || 1973/1973  1.97s/q  eta 0.0 min  gpu0 61% 14.5/15G 74C | gpu1 100% 11.2/15G 76C\n"}
+,{"stream_name":"stdout","time":5343.113545424,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3314: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.\n"}
+,{"stream_name":"stdout","time":5343.113567478,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5343.113572842,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_vl/modeling_qwen3_vl.py:1032: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is /root/.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1505.)\n"}
+,{"stream_name":"stdout","time":5343.113609335,"data":"/usr/local/lib/python3.13/dist-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images\n"}
+,{"stream_name":"stdout","time":5343.113613985,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5343.113617656,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3314: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.\n"}
+,{"stream_name":"stdout","time":5343.113639499,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5343.113643368,"data":"done in 88 min (notebook 1.48 h)\n"}
+,{"stream_name":"stdout","time":5343.324984954,"data":"overlay         8.0T  5.6T  2.4T  70% /\r\n"}
+,{"stream_name":"stdout","time":5466.861429499,"data":"[2 min] Loading weights:  26%|██▌       | 311/1188 [01:38\u003c05:26,  2.69it/s]\n"}
+,{"stream_name":"stdout","time":5586.874817854,"data":"[4 min] Loading weights:  62%|██████▏   | 740/1188 [03:39\u003c02:46,  2.68it/s]\n"}
+,{"stream_name":"stdout","time":5706.877393093,"data":"[6 min] Loading weights: 100%|██████████| 1188/1188 [04:09\u003c00:00,  4.76it/s]\n"}
+,{"stream_name":"stdout","time":5826.879446159,"data":"[8 min] 50/3947  3.63s/q  eta 236.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/50\n"}
+,{"stream_name":"stdout","time":5946.883404087,"data":"[10 min] 75/3947  3.62s/q  eta 233.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/75\n"}
+,{"stream_name":"stdout","time":6066.885331755,"data":"[12 min] 100/3947  3.62s/q  eta 231.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/100\n"}
+,{"stream_name":"stdout","time":6186.886810549,"data":"[14 min] 150/3947  3.61s/q  eta 228.4 min  gpu0 5% 11.3/15G 75C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/150\n"}
+,{"stream_name":"stdout","time":6306.889196684,"data":"[16 min] 175/3947  3.61s/q  eta 226.6 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/175\n"}
+,{"stream_name":"stdout","time":6426.89093263,"data":"[18 min] 200/3947  3.60s/q  eta 225.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/200\n"}
+,{"stream_name":"stdout","time":6546.890955588,"data":"[20 min] 250/3947  3.60s/q  eta 222.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/250\n"}
+,{"stream_name":"stdout","time":6666.892685901,"data":"[22 min] 275/3947  3.60s/q  eta 220.6 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/275\n"}
+,{"stream_name":"stdout","time":6786.894227859,"data":"[24 min] 300/3947  3.60s/q  eta 219.1 min  gpu0 5% 11.3/15G 75C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/300\n"}
+,{"stream_name":"stdout","time":6906.898698829,"data":"[26 min] 350/3947  3.60s/q  eta 216.1 min  gpu0 0% 11.3/15G 75C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/350\n"}
+,{"stream_name":"stdout","time":7026.90102147,"data":"[28 min] 375/3947  3.60s/q  eta 214.5 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/375\n"}
+,{"stream_name":"stdout","time":7146.900368214,"data":"[30 min] 400/3947  3.60s/q  eta 213.1 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/400\n"}
+,{"stream_name":"stdout","time":7266.904772423,"data":"[32 min] 450/3947  3.61s/q  eta 210.1 min  gpu0 5% 11.3/15G 76C | gpu1 79% 7.6/15G 67C  fp16-overflow redo 0/450\n"}
+,{"stream_name":"stdout","time":7386.904183426,"data":"[34 min] 475/3947  3.61s/q  eta 208.7 min  gpu0 0% 11.3/15G 77C | gpu1 95% 7.6/15G 67C  fp16-overflow redo 0/475\n"}
+,{"stream_name":"stdout","time":7506.908637608,"data":"[36 min] 500/3947  3.61s/q  eta 207.2 min  gpu0 5% 11.3/15G 75C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/500\n"}
+,{"stream_name":"stdout","time":7626.915457886,"data":"[38 min] 550/3947  3.61s/q  eta 204.2 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/550\n"}
+,{"stream_name":"stdout","time":7746.915272372,"data":"[40 min] 575/3947  3.61s/q  eta 202.7 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/575\n"}
+,{"stream_name":"stdout","time":7866.917060397,"data":"[42 min] 600/3947  3.61s/q  eta 201.2 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 65C  fp16-overflow redo 0/600\n"}
+,{"stream_name":"stdout","time":7986.916090333,"data":"[44 min] 650/3947  3.61s/q  eta 198.2 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/650\n"}
+,{"stream_name":"stdout","time":8106.918096365,"data":"[46 min] 675/3947  3.61s/q  eta 196.7 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/675\n"}
+,{"stream_name":"stdout","time":8226.92254581,"data":"[48 min] 700/3947  3.61s/q  eta 195.2 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/700\n"}
+,{"stream_name":"stdout","time":8346.923979891,"data":"[50 min] 750/3947  3.61s/q  eta 192.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/750\n"}
+,{"stream_name":"stdout","time":8466.923984446,"data":"[52 min] 775/3947  3.61s/q  eta 190.6 min  gpu0 3% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/775\n"}
+,{"stream_name":"stdout","time":8586.925572105,"data":"[54 min] 800/3947  3.61s/q  eta 189.1 min  gpu0 0% 11.3/15G 76C | gpu1 78% 7.6/15G 66C  fp16-overflow redo 0/800\n"}
+,{"stream_name":"stdout","time":8706.927189741,"data":"[56 min] 850/3947  3.61s/q  eta 186.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/850\n"}
+,{"stream_name":"stdout","time":8826.929180819,"data":"[58 min] 875/3947  3.61s/q  eta 184.6 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/875\n"}
+,{"stream_name":"stdout","time":8946.931280496,"data":"[60 min] 900/3947  3.61s/q  eta 183.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/900\n"}
+,{"stream_name":"stdout","time":9066.933129815,"data":"[62 min] 950/3947  3.61s/q  eta 180.1 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/950\n"}
+,{"stream_name":"stdout","time":9186.937413073,"data":"[64 min] 975/3947  3.61s/q  eta 178.6 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/975\n"}
+,{"stream_name":"stdout","time":9306.942452991,"data":"[66 min] 1000/3947  3.61s/q  eta 177.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1000\n"}
+,{"stream_name":"stdout","time":9426.940703315,"data":"[68 min] 1050/3947  3.61s/q  eta 174.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1050\n"}
+,{"stream_name":"stdout","time":9546.942735956,"data":"[70 min] 1075/3947  3.61s/q  eta 172.6 min  gpu0 5% 11.3/15G 76C | gpu1 90% 7.6/15G 66C  fp16-overflow redo 0/1075\n"}
+,{"stream_name":"stdout","time":9666.941941504,"data":"[72 min] 1100/3947  3.61s/q  eta 171.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1100\n"}
+,{"stream_name":"stdout","time":9786.943267853,"data":"[74 min] 1150/3947  3.61s/q  eta 168.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1150\n"}
+,{"stream_name":"stdout","time":9906.951466568,"data":"[76 min] 1175/3947  3.61s/q  eta 166.6 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 65C  fp16-overflow redo 0/1175\n"}
+,{"stream_name":"stdout","time":10026.947209223,"data":"[78 min] 1200/3947  3.61s/q  eta 165.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 65C  fp16-overflow redo 0/1200\n"}
+,{"stream_name":"stdout","time":10146.948608729,"data":"[80 min] 1250/3947  3.61s/q  eta 162.1 min  gpu0 4% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1250\n"}
+,{"stream_name":"stdout","time":10266.950687886,"data":"[82 min] 1275/3947  3.61s/q  eta 160.6 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1275\n"}
+,{"stream_name":"stdout","time":10386.9526378,"data":"[84 min] 1300/3947  3.61s/q  eta 159.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1300\n"}
+,{"stream_name":"stdout","time":10506.954383509,"data":"[86 min] 1350/3947  3.61s/q  eta 156.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1350\n"}
+,{"stream_name":"stdout","time":10627.073504903,"data":"[88 min] 1375/3947  3.61s/q  eta 154.6 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1375\n"}
+,{"stream_name":"stdout","time":10746.962331549,"data":"[90 min] 1400/3947  3.61s/q  eta 153.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1400\n"}
+,{"stream_name":"stdout","time":10866.96260157,"data":"[92 min] 1450/3947  3.61s/q  eta 150.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1450\n"}
+,{"stream_name":"stdout","time":10986.961183646,"data":"[94 min] 1475/3947  3.61s/q  eta 148.6 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1475\n"}
+,{"stream_name":"stdout","time":11106.962725016,"data":"[96 min] 1500/3947  3.61s/q  eta 147.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1500\n"}
+,{"stream_name":"stdout","time":11226.964604114,"data":"[98 min] 1550/3947  3.61s/q  eta 144.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1550\n"}
+,{"stream_name":"stdout","time":11346.968893359,"data":"[100 min] 1575/3947  3.61s/q  eta 142.6 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1575\n"}
+,{"stream_name":"stdout","time":11466.967685209,"data":"[102 min] 1600/3947  3.61s/q  eta 141.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1600\n"}
+,{"stream_name":"stdout","time":11586.972818482,"data":"[104 min] 1650/3947  3.61s/q  eta 138.1 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1650\n"}
+,{"stream_name":"stdout","time":11706.971234326,"data":"[106 min] 1675/3947  3.61s/q  eta 136.6 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1675\n"}
+,{"stream_name":"stdout","time":11826.972915437,"data":"[108 min] 1700/3947  3.61s/q  eta 135.1 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1700\n"}
+,{"stream_name":"stdout","time":11946.975175914,"data":"[110 min] 1750/3947  3.61s/q  eta 132.0 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 65C  fp16-overflow redo 0/1750\n"}
+,{"stream_name":"stdout","time":12066.97691484,"data":"[112 min] 1775/3947  3.61s/q  eta 130.5 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1775\n"}
+,{"stream_name":"stdout","time":12186.981500869,"data":"[114 min] 1800/3947  3.61s/q  eta 129.0 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1800\n"}
+,{"stream_name":"stdout","time":12306.980994072,"data":"[116 min] 1850/3947  3.61s/q  eta 126.0 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1850\n"}
+,{"stream_name":"stdout","time":12426.982312504,"data":"[118 min] 1875/3947  3.61s/q  eta 124.5 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1875\n"}
+,{"stream_name":"stdout","time":12546.98401815,"data":"[120 min] 1900/3947  3.61s/q  eta 123.0 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/1900\n"}
+,{"stream_name":"stdout","time":12666.985697854,"data":"[122 min] 1950/3947  3.61s/q  eta 120.0 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/1950\n"}
+,{"stream_name":"stdout","time":12786.987527725,"data":"[124 min] 1975/3947  3.61s/q  eta 118.5 min  gpu0 0% 11.3/15G 76C | gpu1 82% 7.6/15G 66C  fp16-overflow redo 0/1975\n"}
+,{"stream_name":"stdout","time":12906.992731934,"data":"[126 min]   warnings.warn(\n"}
+,{"stream_name":"stdout","time":13026.991133431,"data":"[128 min] 2050/3947  3.61s/q  eta 114.0 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2050\n"}
+,{"stream_name":"stdout","time":13146.996204928,"data":"[130 min] 2075/3947  3.61s/q  eta 112.5 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2075\n"}
+,{"stream_name":"stdout","time":13266.994658344,"data":"[132 min] 2100/3947  3.60s/q  eta 111.0 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2100\n"}
+,{"stream_name":"stdout","time":13387.000806031,"data":"[134 min] 2150/3947  3.60s/q  eta 108.0 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2150\n"}
+,{"stream_name":"stdout","time":13507.001760255,"data":"[136 min] 2175/3947  3.60s/q  eta 106.4 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2175\n"}
+,{"stream_name":"stdout","time":13627.002574963,"data":"[138 min] 2200/3947  3.60s/q  eta 104.9 min  gpu0 5% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2200\n"}
+,{"stream_name":"stdout","time":13747.00823756,"data":"[140 min] 2250/3947  3.60s/q  eta 101.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2250\n"}
+,{"stream_name":"stdout","time":13867.007285146,"data":"[142 min] 2275/3947  3.60s/q  eta 100.4 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2275\n"}
+,{"stream_name":"stdout","time":13987.012036959,"data":"[144 min] 2300/3947  3.60s/q  eta 98.9 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2300\n"}
+,{"stream_name":"stdout","time":14107.009900773,"data":"[146 min] 2350/3947  3.60s/q  eta 95.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2350\n"}
+,{"stream_name":"stdout","time":14227.011438512,"data":"[148 min] 2375/3947  3.60s/q  eta 94.4 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2375\n"}
+,{"stream_name":"stdout","time":14347.016621649,"data":"[150 min] 2400/3947  3.60s/q  eta 92.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2400\n"}
+,{"stream_name":"stdout","time":14467.015610395,"data":"[152 min] 2450/3947  3.60s/q  eta 89.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2450\n"}
+,{"stream_name":"stdout","time":14587.01672725,"data":"[154 min] 2475/3947  3.60s/q  eta 88.4 min  gpu0 2% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2475\n"}
+,{"stream_name":"stdout","time":14707.018415829,"data":"[156 min] 2500/3947  3.60s/q  eta 86.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2500\n"}
+,{"stream_name":"stdout","time":14827.020569071,"data":"[158 min] 2550/3947  3.60s/q  eta 83.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2550\n"}
+,{"stream_name":"stdout","time":14947.022535975,"data":"[160 min] 2575/3947  3.60s/q  eta 82.4 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2575\n"}
+,{"stream_name":"stdout","time":15067.027397869,"data":"[162 min] 2600/3947  3.60s/q  eta 80.9 min  gpu0 5% 11.3/15G 75C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2600\n"}
+,{"stream_name":"stdout","time":15187.025580244,"data":"[164 min] 2650/3947  3.60s/q  eta 77.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2650\n"}
+,{"stream_name":"stdout","time":15307.028859072,"data":"[166 min] 2675/3947  3.60s/q  eta 76.4 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2675\n"}
+,{"stream_name":"stdout","time":15427.030605437,"data":"[168 min] 2700/3947  3.60s/q  eta 74.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2700\n"}
+,{"stream_name":"stdout","time":15547.031993049,"data":"[170 min] 2750/3947  3.60s/q  eta 71.9 min  gpu0 4% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2750\n"}
+,{"stream_name":"stdout","time":15667.033674408,"data":"[172 min] 2775/3947  3.60s/q  eta 70.4 min  gpu0 4% 11.3/15G 76C | gpu1 93% 7.6/15G 66C  fp16-overflow redo 0/2775\n"}
+,{"stream_name":"stdout","time":15787.035506534,"data":"[174 min] 2800/3947  3.60s/q  eta 68.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2800\n"}
+,{"stream_name":"stdout","time":15907.040503529,"data":"[176 min] 2850/3947  3.60s/q  eta 65.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2850\n"}
+,{"stream_name":"stdout","time":16027.042572817,"data":"[178 min] 2875/3947  3.60s/q  eta 64.4 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/2875\n"}
+,{"stream_name":"stdout","time":16147.044009103,"data":"[180 min] 2900/3947  3.60s/q  eta 62.9 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2900\n"}
+,{"stream_name":"stdout","time":16267.046480634,"data":"[182 min] 2950/3947  3.60s/q  eta 59.9 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2950\n"}
+,{"stream_name":"stdout","time":16387.053437454,"data":"[184 min] 2975/3947  3.60s/q  eta 58.3 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/2975\n"}
+,{"stream_name":"stdout","time":16507.050859731,"data":"[186 min] 3000/3947  3.60s/q  eta 56.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3000\n"}
+,{"stream_name":"stdout","time":16627.051647739,"data":"[188 min] 3050/3947  3.60s/q  eta 53.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3050\n"}
+,{"stream_name":"stdout","time":16747.049972885,"data":"[190 min] 3075/3947  3.60s/q  eta 52.3 min  gpu0 0% 11.3/15G 76C | gpu1 85% 7.6/15G 66C  fp16-overflow redo 0/3075\n"}
+,{"stream_name":"stdout","time":16867.051830788,"data":"[192 min] 3100/3947  3.60s/q  eta 50.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3100\n"}
+,{"stream_name":"stdout","time":16987.053811551,"data":"[194 min] 3150/3947  3.60s/q  eta 47.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/3150\n"}
+,{"stream_name":"stdout","time":17107.056230371,"data":"[196 min] 3175/3947  3.60s/q  eta 46.3 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3175\n"}
+,{"stream_name":"stdout","time":17227.058010891,"data":"[198 min] 3200/3947  3.60s/q  eta 44.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3200\n"}
+,{"stream_name":"stdout","time":17347.059890276,"data":"[200 min] 3250/3947  3.60s/q  eta 41.8 min  gpu0 0% 11.3/15G 77C | gpu1 99% 7.6/15G 66C  fp16-overflow redo 0/3250\n"}
+,{"stream_name":"stdout","time":17467.062030288,"data":"[202 min] 3275/3947  3.60s/q  eta 40.3 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3275\n"}
+,{"stream_name":"stdout","time":17587.064110222,"data":"[204 min] 3300/3947  3.60s/q  eta 38.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 67C  fp16-overflow redo 0/3300\n"}
+,{"stream_name":"stdout","time":17707.065961195,"data":"[206 min] 3350/3947  3.60s/q  eta 35.8 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3350\n"}
+,{"stream_name":"stdout","time":17827.067854179,"data":"[208 min] 3375/3947  3.60s/q  eta 34.3 min  gpu0 0% 11.3/15G 76C | gpu1 81% 7.6/15G 66C  fp16-overflow redo 0/3375\n"}
+,{"stream_name":"stdout","time":17947.073374798,"data":"[210 min] 3400/3947  3.60s/q  eta 32.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3400\n"}
+,{"stream_name":"stdout","time":18067.078443481,"data":"[212 min] 3450/3947  3.60s/q  eta 29.8 min  gpu0 0% 11.3/15G 76C | gpu1 90% 7.6/15G 66C  fp16-overflow redo 0/3450\n"}
+,{"stream_name":"stdout","time":18187.076396573,"data":"[214 min] 3475/3947  3.60s/q  eta 28.3 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3475\n"}
+,{"stream_name":"stdout","time":18307.078565165,"data":"[216 min] 3500/3947  3.60s/q  eta 26.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 65C  fp16-overflow redo 0/3500\n"}
+,{"stream_name":"stdout","time":18427.079742206,"data":"[218 min] 3550/3947  3.60s/q  eta 23.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3550\n"}
+,{"stream_name":"stdout","time":18547.086515977,"data":"[220 min] 3575/3947  3.60s/q  eta 22.3 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3575\n"}
+,{"stream_name":"stdout","time":18667.090407602,"data":"[222 min] 3600/3947  3.60s/q  eta 20.8 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3600\n"}
+,{"stream_name":"stdout","time":18787.085296845,"data":"[224 min] 3650/3947  3.60s/q  eta 17.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3650\n"}
+,{"stream_name":"stdout","time":18907.091812196,"data":"[226 min] 3675/3947  3.60s/q  eta 16.3 min  gpu0 0% 11.3/15G 77C | gpu1 89% 7.6/15G 66C  fp16-overflow redo 0/3675\n"}
+,{"stream_name":"stdout","time":19027.089692453,"data":"[228 min] 3700/3947  3.60s/q  eta 14.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3700\n"}
+,{"stream_name":"stdout","time":19147.091688318,"data":"[230 min] 3750/3947  3.60s/q  eta 11.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3750\n"}
+,{"stream_name":"stdout","time":19267.093609293,"data":"[232 min] 3775/3947  3.60s/q  eta 10.3 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3775\n"}
+,{"stream_name":"stdout","time":19387.095250519,"data":"[234 min] 3800/3947  3.60s/q  eta 8.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3800\n"}
+,{"stream_name":"stdout","time":19507.09723491,"data":"[236 min] 3850/3947  3.60s/q  eta 5.8 min  gpu0 0% 11.3/15G 77C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3850\n"}
+,{"stream_name":"stdout","time":19627.099581665,"data":"[238 min] 3875/3947  3.60s/q  eta 4.3 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3875\n"}
+,{"stream_name":"stdout","time":19747.101571656,"data":"[240 min] 3900/3947  3.60s/q  eta 2.8 min  gpu0 0% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3900\n"}
+,{"stream_name":"stdout","time":19867.103968799,"data":"[242 min] 3947/3947  3.60s/q  eta 0.0 min  gpu0 5% 11.3/15G 76C | gpu1 100% 7.6/15G 66C  fp16-overflow redo 0/3947\n"}
+,{"stream_name":"stdout","time":19867.104811467,"data":"/usr/local/lib/python3.13/dist-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images\n"}
+,{"stream_name":"stdout","time":19867.104832611,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":19867.104838439,"data":"done in 242 min (notebook 5.52 h)\n"}
+,{"stream_name":"stdout","time":19880.797195331,"data":"stacker rows: 596  features: ['ho_g4.csv', 'ho_l4kb.csv', 'text']\r\n"}
+,{"stream_name":"stdout","time":19880.797233344,"data":"  ho_g4.csv                    alone acc 0.7970\r\n"}
+,{"stream_name":"stdout","time":19880.797239127,"data":"  ho_l4kb.csv                  alone acc 0.6930\r\n"}
+,{"stream_name":"stdout","time":19880.797244383,"data":"  text                         alone acc 0.3758\r\n"}
+,{"stream_name":"stdout","time":19881.155924459,"data":"STACK CV ACC 0.8235 (+-0.0051)\r\n"}
+,{"stream_name":"stdout","time":19881.155980039,"data":"weights: {'ho_g4.csv': np.float64(0.224), 'ho_l4kb.csv': np.float64(0.523), 'text': np.float64(0.18)} bias [2.159]\r\n"}
+,{"stream_name":"stdout","time":19881.156002627,"data":"wrote submission.csv (3947 rows); letter dist: {'B': 0.229, 'C': 0.206, 'D': 0.202, 'A': 0.197, 'E': 0.165}\r\n"}
+,{"stream_name":"stdout","time":19883.119227894,"data":"stacker rows: 596  features: ['ho_g4.csv', 'ho_l4kb.csv']\r\n"}
+,{"stream_name":"stdout","time":19883.119263457,"data":"  ho_g4.csv                    alone acc 0.7970\r\n"}
+,{"stream_name":"stdout","time":19883.119280114,"data":"  ho_l4kb.csv                  alone acc 0.6930\r\n"}
+,{"stream_name":"stdout","time":19883.322624169,"data":"STACK CV ACC 0.8205 (+-0.0050)\r\n"}
+,{"stream_name":"stdout","time":19883.322652796,"data":"weights: {'ho_g4.csv': np.float64(0.225), 'ho_l4kb.csv': np.float64(0.555)} bias [1.867]\r\n"}
+,{"stream_name":"stdout","time":19883.32265771,"data":"wrote submission_robust.csv (3947 rows); letter dist: {'B': 0.233, 'C': 0.206, 'D': 0.198, 'A': 0.197, 'E': 0.166}\r\n"}
+,{"stream_name":"stdout","time":19893.826227542,"data":"stacker rows: 596  features: ['ho_g4.csv', 'text']\r\n"}
+,{"stream_name":"stdout","time":19893.826266538,"data":"  ho_g4.csv                    alone acc 0.7970\r\n"}
+,{"stream_name":"stdout","time":19893.826271473,"data":"  text                         alone acc 0.3758\r\n"}
+,{"stream_name":"stdout","time":19894.026889228,"data":"STACK CV ACC 0.8003 (+-0.0058)\r\n"}
+,{"stream_name":"stdout","time":19894.026916478,"data":"weights: {'ho_g4.csv': np.float64(0.285), 'text': np.float64(0.268)} bias [1.575]\r\n"}
+,{"stream_name":"stdout","time":19894.026921923,"data":"wrote submission_gemma.csv (3947 rows); letter dist: {'B': 0.238, 'C': 0.21, 'D': 0.2, 'A': 0.196, 'E': 0.156}\r\n"}
+,{"stream_name":"stdout","time":19894.382006571,"data":"submission.csv         ok  letters {'B': 0.229, 'C': 0.206, 'D': 0.202, 'A': 0.197, 'E': 0.165}\n"}
+,{"stream_name":"stdout","time":19894.382038168,"data":"submission_robust.csv  ok  letters {'B': 0.233, 'C': 0.206, 'D': 0.198, 'A': 0.197, 'E': 0.166}\n"}
+,{"stream_name":"stdout","time":19894.382043258,"data":"submission_gemma.csv   ok  letters {'B': 0.238, 'C': 0.21, 'D': 0.2, 'A': 0.196, 'E': 0.156}\n"}
+,{"stream_name":"stdout","time":19894.406538755,"data":"id,answer\r\n"}
+,{"stream_name":"stdout","time":19894.406569705,"data":"test_00001,A\r\n"}
+,{"stream_name":"stdout","time":19894.406578787,"data":"test_00002,E\r\n"}
+,{"stream_name":"stdout","time":19894.508837489,"data":"NOTEBOOK TIME 5.52 h  (single session, Internet off, 2x T4)\n"}
+,{"stream_name":"stderr","time":19900.273146631,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19900.273181136,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19900.541661365,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19900.541692236,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19901.562822474,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19901.671136546,"data":"[NbConvertApp] Writing 74763 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19904.532891265,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19905.507713452,"data":"[NbConvertApp] Writing 488515 bytes to __results__.html\n"}
+]

@@ -20,6 +20,7 @@ import glob
 import json
 import math
 import os
+import subprocess
 import time
 
 import numpy as np
@@ -27,6 +28,17 @@ import pandas as pd
 import torch
 from PIL import Image
 from transformers import AutoModelForImageTextToText, AutoProcessor
+
+
+def gpu_stats():
+    """'gpu0 97% 11.2/15G 71C | gpu1 ...' from nvidia-smi (all GPUs, a snapshot); '' if unavailable."""
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=index,utilization.gpu,memory.used,memory.total,temperature.gpu",
+                              "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=10).stdout
+        rows = [[x.strip() for x in l.split(",")] for l in out.strip().splitlines()]
+        return " | ".join(f"gpu{i} {u}% {int(m) / 1024:.1f}/{int(t) / 1024:.0f}G {c}C" for i, u, m, t, c in rows)
+    except Exception:
+        return ""
 
 LETTERS = "ABCDE"
 SYSTEM = (
@@ -116,8 +128,21 @@ def main():
     ap.add_argument("--dtype", choices=["auto", "fp16", "bf16"], default="auto")
     ap.add_argument("--no-image", action="store_true", help="blind ablation: question + options only")
     ap.add_argument("--ids-file", default=None, help="only score the ids listed in this file")
+    ap.add_argument("--load-4bit", action="store_true",
+                    help="bitsandbytes nf4 weights (language model only), for ~27B models on 2x T4")
     ap.add_argument("--adapter", default=None, help="LoRA adapter dir (peft) to load on top of --model")
     ap.add_argument("--kb", default=None, help="kb_leads.parquet: add Wikipedia snippets for the options (kb.py)")
+    ap.add_argument("--template-kwargs", default="{}",
+                    help='extra chat-template kwargs as JSON, e.g. \'{"reasoning_strength": "none"}\' (Muse Glimmer)')
+    ap.add_argument("--answer-prefix", default="",
+                    help="text appended after the generation prompt so the next token is the answer letter, "
+                         "e.g. ' to=user<|message|>' for Muse Glimmer (skips its reasoning channel)")
+    ap.add_argument("--bnb-compute", choices=["same", "fp16"], default="same",
+                    help="with --load-4bit: dtype of the 4-bit matmuls. 'fp16' with --dtype bf16 = fast fp16 tensor-core "
+                         "matmuls on T4 while norms/residuals/vision stay bf16 (no overflow there); a question whose "
+                         "logits overflow is redone with bf16 matmuls")
+    ap.add_argument("--deadline", type=float, default=0,
+                    help="unix time: stop cleanly (rows so far are saved; rerun resumes) before a Kaggle session limit")
     ap.add_argument("--out", required=True, help="CSV of per-question log-probs (resumable)")
     ap.add_argument("--submission", default=None, help="write id,answer CSV (test split)")
     args = ap.parse_args()
@@ -138,13 +163,47 @@ def main():
         dtype = {"fp16": torch.float16, "bf16": torch.bfloat16}.get(args.dtype, dtype)
         print(f"loading {args.model} as {dtype} on {torch.cuda.device_count()} GPU(s)")
         processor = AutoProcessor.from_pretrained(args.model)
+        quant = {}
+        mm_dtype = torch.float16 if args.bnb_compute == "fp16" else dtype
+        if args.load_4bit:
+            from transformers import BitsAndBytesConfig
+            quant["quantization_config"] = BitsAndBytesConfig(
+                load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=mm_dtype,
+                bnb_4bit_use_double_quant=True,  # keep vision + embeddings unquantized (Qwen and Gemma module names)
+                llm_int8_skip_modules=["visual", "vision_tower", "embed_vision", "multi_modal_projector",
+                                       "embed_tokens", "lm_head"])
         model = AutoModelForImageTextToText.from_pretrained(
-            args.model, dtype=dtype, device_map="auto", attn_implementation="sdpa").eval()
+            args.model, dtype=dtype, device_map="auto", attn_implementation="sdpa",
+            use_kernels=False, **quant).eval()  # no Hub kernels: they need internet (offline run fails)
         if args.adapter:
             from peft import PeftModel
-            model = PeftModel.from_pretrained(model, args.adapter).merge_and_unload().eval()
-            print(f"merged LoRA adapter {args.adapter}")
+            if args.load_4bit:  # merging into nf4 weights would re-quantize them: keep LoRA as a separate branch
+                model = PeftModel.from_pretrained(model, args.adapter).eval()
+                print(f"LoRA adapter {args.adapter} (unmerged, 4-bit base)")
+            else:
+                model = PeftModel.from_pretrained(model, args.adapter).merge_and_unload().eval()
+                print(f"merged LoRA adapter {args.adapter}")
         ids = letter_token_ids(processor.tokenizer)
+
+        # 4-bit layers whose matmul dtype can be switched per question (bnb casts the input to compute_dtype and
+        # the output back to the input dtype, so the rest of the model stays in `dtype`)
+        lin4 = []
+        if args.load_4bit and mm_dtype != dtype:
+            import bitsandbytes as bnb
+            lin4 = [m for m in model.modules() if isinstance(m, bnb.nn.Linear4bit)]
+            print(f"{len(lin4)} 4-bit layers: matmuls in {mm_dtype}, rest in {dtype}")
+        fb = {"rows": 0, "fallback": 0, "fast": bool(lin4)}
+
+        def set_mm(dt):
+            for m in lin4:
+                m.compute_dtype = dt
+
+        def forward(inputs):
+            with torch.inference_mode():
+                try:
+                    return model(**inputs, logits_to_keep=1)
+                except TypeError:
+                    return model(**inputs)
 
         kb = None
         if args.kb:
@@ -158,15 +217,26 @@ def main():
                 {"role": "user", "content": ([] if img is None else [{"type": "image"}])
                                             + [{"type": "text", "text": build_prompt(question, options, ctx)}]},
             ]
-            text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+            text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True,
+                                                 enable_thinking=False,  # Qwen3.5+: answer directly; ignored by Qwen3-VL
+                                                 **json.loads(args.template_kwargs)) + args.answer_prefix
             kw = {} if img is None else {"images": [img]}
             inputs = processor(text=[text], return_tensors="pt", **kw).to(model.device)
-            with torch.inference_mode():
-                try:
-                    out = model(**inputs, logits_to_keep=1)
-                except TypeError:
-                    out = model(**inputs)
-            lg = out.logits[0, -1, ids].float()
+            for k, v in inputs.items():  # pixel_values come as fp32; Gemma-4 does not cast them (Qwen does it itself)
+                if torch.is_floating_point(v):
+                    inputs[k] = v.to(dtype)
+            lg = forward(inputs).logits[0, -1, ids].float()
+            if fb["fast"]:
+                fb["rows"] += 1
+                if not torch.isfinite(lg).all():  # an fp16 matmul overflowed: redo this question with bf16 matmuls
+                    fb["fallback"] += 1
+                    set_mm(dtype)
+                    lg = forward(inputs).logits[0, -1, ids].float()
+                    set_mm(mm_dtype)
+                    if fb["rows"] >= 20 and fb["fallback"] > fb["rows"] / 2:  # fp16 rarely works: stop paying twice
+                        print(f"[warn] {fb['fallback']}/{fb['rows']} questions overflowed in fp16: bf16 matmuls from now on")
+                        set_mm(dtype)
+                        fb["fast"] = False
             if not torch.isfinite(lg).all():
                 raise RuntimeError("non-finite logits (fp16 overflow?)")
             return torch.log_softmax(lg, -1).cpu().numpy()
@@ -189,6 +259,11 @@ def main():
                     torch.cuda.empty_cache()
                 nan_rows += 1
                 print(f"[warn] {r.id}: {e}; writing uniform probs")
+                if nan_rows == 1:
+                    import traceback
+                    traceback.print_exc()
+                if nan_rows == i >= 5:  # a systematic error, not an odd question: stop instead of writing junk
+                    raise SystemExit(f"the first {i} questions all failed; stopping")
                 acc = np.full(5, -math.log(5))
             row = {"id": r.id, "qtype": r.qtype, **{f"lp_{L}": acc[j] for j, L in enumerate(LETTERS)},
                    "pred": LETTERS[int(acc.argmax())]}
@@ -199,7 +274,12 @@ def main():
                 pd.DataFrame(buf).to_csv(args.out, mode="a", header=not os.path.exists(args.out), index=False)
                 buf = []
                 rate = (time.time() - t0) / i
-                print(f"{i}/{len(todo)}  {rate:.2f}s/q  eta {rate * (len(todo) - i) / 60:.1f} min", flush=True)
+                fbs = f"  fp16-overflow redo {fb['fallback']}/{fb['rows']}" if lin4 else ""
+                print(f"{i}/{len(todo)}  {rate:.2f}s/q  eta {rate * (len(todo) - i) / 60:.1f} min  {gpu_stats()}{fbs}",
+                      flush=True)
+                if args.deadline and time.time() + 3 * rate * 25 > args.deadline:
+                    print(f"[warn] stopping at the deadline after {i}/{len(todo)} rows (saved; a rerun resumes)")
+                    break
         if nan_rows:
             print(f"[warn] {nan_rows} rows failed and got uniform probs")
 

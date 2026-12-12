@@ -1,0 +1,291 @@
+[{"stream_name":"stderr","time":6.763518182,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.76356104,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.763567484,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.763571774,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.322447527,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.32247843,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.322483815,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.322487698,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.374649259,"data":"6 wheels\n"}
+,{"stream_name":"stdout","time":44.146216664,"data":"torch 2.11.0+cu130 transformers 5.26.0 peft 0.21.2 GPUs 2\n"}
+,{"stream_name":"stdout","time":44.146257587,"data":"name, memory.total [MiB]\r\n"}
+,{"stream_name":"stdout","time":44.146262367,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":44.146265333,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":44.264622081,"data":"Writing vlm_score.py\n"}
+,{"stream_name":"stdout","time":44.277563622,"data":"Writing stack.py\n"}
+,{"stream_name":"stdout","time":44.290307407,"data":"Writing kb.py\n"}
+,{"stream_name":"stdout","time":50.385238218,"data":"M8   /kaggle/input/notebooks/jubayerahmedsojib/ruet-weights-q3vl8b/Qwen3-VL-8B-Instruct\n"}
+,{"stream_name":"stdout","time":50.385287323,"data":"M4   /kaggle/input/notebooks/jubayerahmedsojib/ruet-weights-q3vl4b/Qwen3-VL-4B-Instruct\n"}
+,{"stream_name":"stdout","time":50.385295501,"data":"M9   /kaggle/input/notebooks/jubayerahmedsojib/ruet-weights-q35-9b/Qwen3.5-9B\n"}
+,{"stream_name":"stdout","time":50.385300527,"data":"A8   /kaggle/input/datasets/jubayerahmedsojib/ruet-lora-q3vl8b-adapter\n"}
+,{"stream_name":"stdout","time":50.385305663,"data":"A4   /kaggle/input/notebooks/jubayerahmedsojib/ruet-lora-q3vl4b/lora_q3vl4b/epoch2\n"}
+,{"stream_name":"stdout","time":50.385310897,"data":"KB   /kaggle/input/datasets/jubayerahmedsojib/ruet-kb-bnwiki-leads/kb_leads.parquet\n"}
+,{"stream_name":"stdout","time":50.38531558,"data":"HOLD /kaggle/input/notebooks/jubayerahmedsojib/ruet-lora-q3vl4b/holdout_ids.txt\n"}
+,{"stream_name":"stdout","time":50.385320251,"data":"DATA /kaggle/input/competitions/ruet-cse-fest-2-k-27-datathon\n"}
+,{"stream_name":"stdout","time":77.84406239,"data":"warm-up Qwen3-VL-4B-Instruct: 27s\n"}
+,{"stream_name":"stdout","time":197.851924843,"data":"[2 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":317.852514478,"data":"[4 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":437.85531074,"data":"[6 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":557.856916222,"data":"[8 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":677.859807651,"data":"[10 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":797.862030994,"data":"[12 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":917.866505902,"data":"[14 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1037.866968018,"data":"[16 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1157.872610918,"data":"[18 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1277.874018835,"data":"[20 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1397.876439922,"data":"[22 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1517.880560239,"data":"[24 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1637.885097376,"data":"[26 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1757.88683683,"data":"[28 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1877.896430292,"data":"[30 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1997.897472468,"data":"[32 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2117.90127729,"data":"[34 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2237.905514357,"data":"[36 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2357.907476008,"data":"[38 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2477.911086512,"data":"[40 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2597.91529608,"data":"[42 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2717.919740136,"data":"[44 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2837.924250638,"data":"[46 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":2957.931701045,"data":"[48 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3077.934690999,"data":"[50 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3197.940449876,"data":"[52 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3317.946414048,"data":"[54 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3437.952269126,"data":"[56 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3557.959957354,"data":"[58 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3677.965008374,"data":"[60 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3797.968995825,"data":"[62 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":3917.977112018,"data":"[64 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4037.981362194,"data":"[66 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4157.991370738,"data":"[68 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4277.994342744,"data":"[70 min] 1974/1974  2.11s/q  eta 0.0 min  gpu0 100% 14.5/15G 76C | gpu1 100% 11.2/15G 75C || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4398.000421898,"data":"[72 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4518.007595798,"data":"[74 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":4638.011547593,"data":"[76 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":4758.017630778,"data":"[78 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":4878.022238373,"data":"[80 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":4998.032361021,"data":"[82 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5118.034775619,"data":"[84 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5238.044444791,"data":"[86 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5358.045547194,"data":"[88 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5478.050246478,"data":"[90 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs` || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5598.057074534,"data":"[92 min] why       1.000      1 || 1973/1973  2.24s/q  eta 0.0 min  gpu0 100% 11.2/15G 77C | gpu1 100% 11.2/15G 75C\n"}
+,{"stream_name":"stdout","time":5598.059459522,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5598.059478666,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5598.059485082,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5598.059491042,"data":"ACCURACY 0.6930  (n=596)\n"}
+,{"stream_name":"stdout","time":5598.059495412,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":5598.059500133,"data":"done in 92 min\n"}
+,{"stream_name":"stdout","time":5630.678102221,"data":"warm-up Qwen3-VL-8B-Instruct: 33s\n"}
+,{"stream_name":"stdout","time":5750.679928533,"data":"[2 min] Loading weights:  15%|█▌        | 115/750 [01:29\u003c08:35,  1.23it/s]\n"}
+,{"stream_name":"stdout","time":5870.681417704,"data":"[4 min] Loading weights:  18%|█▊        | 137/750 [03:40\u003c30:17,  2.97s/it]\n"}
+,{"stream_name":"stdout","time":5990.683010413,"data":"[6 min] Loading weights:  34%|███▍      | 257/750 [05:49\u003c08:28,  1.03s/it]\n"}
+,{"stream_name":"stdout","time":6110.684498,"data":"[8 min] Loading weights:  36%|███▌      | 269/750 [07:40\u003c22:14,  2.77s/it]\n"}
+,{"stream_name":"stdout","time":6230.685923415,"data":"[10 min] Loading weights:  39%|███▉      | 292/750 [09:48\u003c35:03,  4.59s/it]\n"}
+,{"stream_name":"stdout","time":6350.687058325,"data":"[12 min] Loading weights:  86%|████████▌ | 643/750 [11:49\u003c00:41,  2.56it/s]\n"}
+,{"stream_name":"stdout","time":6470.694045065,"data":"[14 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":6590.690274672,"data":"[16 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":6710.691798159,"data":"[18 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":6830.693816512,"data":"[20 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":6950.698552313,"data":"[22 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7070.699147665,"data":"[24 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7190.698474331,"data":"[26 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7310.700568415,"data":"[28 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7430.70256334,"data":"[30 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7550.704782037,"data":"[32 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7670.706672907,"data":"[34 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7790.710051221,"data":"[36 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":7910.710621554,"data":"[38 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8030.713406875,"data":"[40 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8150.717842352,"data":"[42 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8270.71718719,"data":"[44 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8390.719191231,"data":"[46 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8510.723811819,"data":"[48 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8630.72339986,"data":"[50 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8750.725810952,"data":"[52 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8870.730571628,"data":"[54 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":8990.731291139,"data":"[56 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9110.733593975,"data":"[58 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9230.736196234,"data":"[60 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9350.744702698,"data":"[62 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9470.745822137,"data":"[64 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9590.863062412,"data":"[66 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9710.748927338,"data":"[68 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9830.756398883,"data":"[70 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":9950.757830423,"data":"[72 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10070.75904571,"data":"[74 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10190.766645168,"data":"[76 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10310.76870627,"data":"[78 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10430.773807729,"data":"[80 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10550.77380767,"data":"[82 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10670.776907758,"data":"[84 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10790.779794432,"data":"[86 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":10910.791868542,"data":"[88 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11030.787876282,"data":"[90 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11150.799284068,"data":"[92 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11270.799140403,"data":"[94 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11390.80229542,"data":"[96 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11510.80367156,"data":"[98 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11630.809383116,"data":"[100 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11750.812779141,"data":"[102 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11870.821881493,"data":"[104 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":11990.821851052,"data":"[106 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12110.825748776,"data":"[108 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12230.830018951,"data":"[110 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12350.832905443,"data":"[112 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12470.840530379,"data":"[114 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12590.842145524,"data":"[116 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12710.852174578,"data":"[118 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12830.860206579,"data":"[120 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":12950.860165115,"data":"[122 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13070.860831309,"data":"[124 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13190.864771799,"data":"[126 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13310.873320181,"data":"[128 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13430.873870196,"data":"[130 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13550.877414899,"data":"[132 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13670.885367403,"data":"[134 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13790.888879451,"data":"[136 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":13910.889500057,"data":"[138 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14030.896483385,"data":"[140 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14150.900060184,"data":"[142 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14270.904722625,"data":"[144 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14390.904731307,"data":"[146 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14510.908819979,"data":"[148 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14630.91542532,"data":"[150 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14750.926637214,"data":"[152 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14870.922672317,"data":"[154 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":14990.92746145,"data":"[156 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":15110.931740702,"data":"[158 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":15230.939536938,"data":"[160 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":15350.942535448,"data":"[162 min] [transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":15470.94720078,"data":"[164 min] why       1.000      1\n"}
+,{"stream_name":"stdout","time":15470.94799272,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":15470.948012852,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":15470.948028159,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":15470.948031742,"data":"ACCURACY 0.7114  (n=596)\n"}
+,{"stream_name":"stdout","time":15470.948035085,"data":"done in 164 min\n"}
+,{"stream_name":"stdout","time":15480.40924512,"data":"stacker rows: 596  features: ['ho_l8b.csv', 'ho_l4kb.csv', 'text']\r\n"}
+,{"stream_name":"stdout","time":15480.409284578,"data":"  ho_l8b.csv                   alone acc 0.7114\r\n"}
+,{"stream_name":"stdout","time":15480.40928984,"data":"  ho_l4kb.csv                  alone acc 0.6930\r\n"}
+,{"stream_name":"stdout","time":15480.409294546,"data":"  text                         alone acc 0.3758\r\n"}
+,{"stream_name":"stdout","time":15480.510599693,"data":"STACK CV ACC 0.7429 (+-0.0075)\r\n"}
+,{"stream_name":"stdout","time":15480.510622204,"data":"weights: {'ho_l8b.csv': np.float64(0.515), 'ho_l4kb.csv': np.float64(0.535), 'text': np.float64(0.171)} bias [1.602]\r\n"}
+,{"stream_name":"stdout","time":15480.510627049,"data":"wrote submission_no9b.csv (3947 rows); letter dist: {'B': 0.213, 'C': 0.21, 'A': 0.2, 'D': 0.194, 'E': 0.183}\r\n"}
+,{"stream_name":"stdout","time":15546.604581141,"data":"warm-up Qwen3.5-9B: 66s\n"}
+,{"stream_name":"stdout","time":15666.605236582,"data":"[2 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":15786.606716177,"data":"[4 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":15906.607892184,"data":"[6 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":16026.611628996,"data":"[8 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":16146.613383704,"data":"[10 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":16266.611706177,"data":"[12 min] Loading weights:  18%|█▊        | 135/760 [11:44\u003c27:21,  2.63s/it]  \n"}
+,{"stream_name":"stdout","time":16386.615312104,"data":"[14 min] Loading weights:  20%|██        | 152/760 [13:19\u003c30:18,  2.99s/it]\n"}
+,{"stream_name":"stdout","time":16506.618313316,"data":"[16 min] Loading weights:  23%|██▎       | 174/760 [15:22\u003c50:12,  5.14s/it]\n"}
+,{"stream_name":"stdout","time":16626.615818225,"data":"[18 min] Loading weights:  25%|██▍       | 188/760 [16:30\u003c48:55,  5.13s/it]\n"}
+,{"stream_name":"stdout","time":16746.617846527,"data":"[20 min] Loading weights:  29%|██▉       | 224/760 [18:50\u003c16:44,  1.87s/it]  \n"}
+,{"stream_name":"stdout","time":16866.619121937,"data":"[22 min] Loading weights:  32%|███▏      | 241/760 [21:38\u003c59:21,  6.86s/it]\n"}
+,{"stream_name":"stdout","time":16986.619869366,"data":"[24 min] Loading weights:  35%|███▌      | 266/760 [23:45\u003c39:13,  4.76s/it]  \n"}
+,{"stream_name":"stdout","time":17106.623570662,"data":"[26 min] Loading weights:  38%|███▊      | 292/760 [25:10\u003c13:44,  1.76s/it]\n"}
+,{"stream_name":"stdout","time":17226.622784238,"data":"[28 min] Loading weights:  41%|████      | 308/760 [27:41\u003c54:47,  7.27s/it]\n"}
+,{"stream_name":"stdout","time":17346.624037561,"data":"[30 min] Loading weights:  44%|████▍     | 333/760 [29:46\u003c43:03,  6.05s/it]\n"}
+,{"stream_name":"stdout","time":17466.626718561,"data":"[32 min] Loading weights:  47%|████▋     | 359/760 [31:00\u003c21:21,  3.20s/it]\n"}
+,{"stream_name":"stdout","time":17586.627525016,"data":"[34 min] Loading weights:  51%|█████     | 384/760 [33:19\u003c21:57,  3.50s/it]\n"}
+,{"stream_name":"stdout","time":17706.628348821,"data":"[36 min] Loading weights:  54%|█████▍    | 411/760 [35:18\u003c13:41,  2.35s/it]\n"}
+,{"stream_name":"stdout","time":17826.629368736,"data":"[38 min] Loading weights:  65%|██████▍   | 491/760 [37:45\u003c02:26,  1.83it/s]\n"}
+,{"stream_name":"stdout","time":17946.631170949,"data":"[40 min] Loading weights:  92%|█████████▏| 699/760 [39:46\u003c00:38,  1.60it/s]\n"}
+,{"stream_name":"stdout","time":18066.636719064,"data":"[42 min] 25/3947  2.01s/q  eta 131.3 min  gpu0 0% 10.0/15G 75C | gpu1 100% 9.2/15G 71C\n"}
+,{"stream_name":"stdout","time":18186.637550271,"data":"[44 min] 125/3947  1.58s/q  eta 100.4 min  gpu0 0% 10.4/15G 77C | gpu1 100% 9.5/15G 71C\n"}
+,{"stream_name":"stdout","time":18306.639005462,"data":"[46 min] 200/3947  1.54s/q  eta 96.1 min  gpu0 0% 10.4/15G 76C | gpu1 97% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":18426.639987657,"data":"[48 min] 275/3947  1.53s/q  eta 93.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":18546.641643334,"data":"[50 min] 350/3947  1.53s/q  eta 91.6 min  gpu0 0% 10.4/15G 77C | gpu1 99% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":18666.639565416,"data":"[52 min] 425/3947  1.52s/q  eta 89.1 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":18786.644299554,"data":"[54 min] 500/3947  1.52s/q  eta 87.5 min  gpu0 0% 10.4/15G 76C | gpu1 85% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":18906.641574227,"data":"[56 min] 600/3947  1.52s/q  eta 84.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":19026.642883913,"data":"[58 min] 675/3947  1.52s/q  eta 82.9 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":19146.644493241,"data":"[60 min] 750/3947  1.52s/q  eta 81.2 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":19266.646749181,"data":"[62 min] 825/3947  1.53s/q  eta 79.4 min  gpu0 0% 10.4/15G 76C | gpu1 99% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":19386.647615029,"data":"[64 min] 900/3947  1.53s/q  eta 77.5 min  gpu0 0% 10.4/15G 77C | gpu1 86% 9.5/15G 69C\n"}
+,{"stream_name":"stdout","time":19506.648819644,"data":"[66 min] 975/3947  1.53s/q  eta 75.6 min  gpu0 0% 10.4/15G 76C | gpu1 100% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":19626.650195021,"data":"[68 min] 1050/3947  1.53s/q  eta 73.9 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 69C\n"}
+,{"stream_name":"stdout","time":19746.651929675,"data":"[70 min] 1125/3947  1.53s/q  eta 71.9 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C\n"}
+,{"stream_name":"stdout","time":19866.652720609,"data":"[72 min] 1225/3947  1.53s/q  eta 69.4 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C\n"}
+,{"stream_name":"stdout","time":19986.654863651,"data":"[74 min] 1300/3947  1.53s/q  eta 67.4 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 69C\n"}
+,{"stream_name":"stdout","time":20106.662746413,"data":"[76 min] 1375/3947  1.53s/q  eta 65.4 min  gpu0 0% 10.5/15G 77C | gpu1 100% 9.6/15G 70C\n"}
+,{"stream_name":"stdout","time":20226.657066958,"data":"[78 min] 1450/3947  1.52s/q  eta 63.3 min  gpu0 0% 10.7/15G 76C | gpu1 97% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":20346.66349181,"data":"[80 min] 1525/3947  1.52s/q  eta 61.4 min  gpu0 0% 10.7/15G 77C | gpu1 83% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":20466.660116749,"data":"[82 min] 1600/3947  1.52s/q  eta 59.6 min  gpu0 0% 10.7/15G 75C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":20586.661394805,"data":"[84 min] 1700/3947  1.53s/q  eta 57.2 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":20706.662615516,"data":"[86 min] 1775/3947  1.52s/q  eta 55.1 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":20826.667109443,"data":"[88 min] 1850/3947  1.52s/q  eta 53.2 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":20946.665371654,"data":"[90 min] 1925/3947  1.52s/q  eta 51.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":21066.666846511,"data":"[92 min]   warnings.warn(\n"}
+,{"stream_name":"stdout","time":21186.668143557,"data":"[94 min] 2100/3947  1.52s/q  eta 46.8 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":21306.673793558,"data":"[96 min] 2175/3947  1.52s/q  eta 44.9 min  gpu0 0% 10.7/15G 76C | gpu1 94% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":21426.675919586,"data":"[98 min] 2250/3947  1.52s/q  eta 43.0 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":21546.67676786,"data":"[100 min] 2325/3947  1.52s/q  eta 41.0 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":21666.677951103,"data":"[102 min] 2400/3947  1.52s/q  eta 39.1 min  gpu0 0% 10.7/15G 76C | gpu1 61% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":21786.67518222,"data":"[104 min] 2500/3947  1.52s/q  eta 36.6 min  gpu0 0% 10.7/15G 76C | gpu1 86% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":21906.676271649,"data":"[106 min] 2575/3947  1.52s/q  eta 34.7 min  gpu0 0% 10.7/15G 77C | gpu1 87% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":22026.677733583,"data":"[108 min] 2650/3947  1.52s/q  eta 32.8 min  gpu0 0% 10.7/15G 76C | gpu1 93% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":22146.679588262,"data":"[110 min] 2725/3947  1.51s/q  eta 30.9 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":22266.685267698,"data":"[112 min] 2800/3947  1.52s/q  eta 29.0 min  gpu0 0% 10.7/15G 76C | gpu1 99% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":22386.682276427,"data":"[114 min] 2900/3947  1.52s/q  eta 26.4 min  gpu0 0% 10.7/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":22506.689365313,"data":"[116 min] 2975/3947  1.52s/q  eta 24.6 min  gpu0 0% 10.7/15G 77C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":22626.689925797,"data":"[118 min] 3050/3947  1.52s/q  eta 22.7 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C\n"}
+,{"stream_name":"stdout","time":22746.692483678,"data":"[120 min] 3125/3947  1.52s/q  eta 20.8 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C\n"}
+,{"stream_name":"stdout","time":22866.68772377,"data":"[122 min] 3200/3947  1.52s/q  eta 18.9 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":22986.689417815,"data":"[124 min] 3275/3947  1.51s/q  eta 17.0 min  gpu0 13% 10.8/15G 76C | gpu1 99% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23106.695601395,"data":"[126 min] 3375/3947  1.51s/q  eta 14.4 min  gpu0 0% 10.8/15G 75C | gpu1 100% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23226.696568446,"data":"[128 min] 3450/3947  1.51s/q  eta 12.5 min  gpu0 0% 10.8/15G 76C | gpu1 88% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23346.69808478,"data":"[130 min] 3525/3947  1.51s/q  eta 10.6 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23466.694882309,"data":"[132 min] 3600/3947  1.51s/q  eta 8.8 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23586.696449649,"data":"[134 min] 3675/3947  1.51s/q  eta 6.9 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23706.697545297,"data":"[136 min] 3750/3947  1.52s/q  eta 5.0 min  gpu0 0% 10.8/15G 76C | gpu1 98% 10.0/15G 69C\n"}
+,{"stream_name":"stdout","time":23826.704321096,"data":"[138 min] 3850/3947  1.52s/q  eta 2.4 min  gpu0 0% 10.8/15G 77C | gpu1 100% 10.0/15G 70C\n"}
+,{"stream_name":"stdout","time":23946.706286398,"data":"[140 min] 3925/3947  1.52s/q  eta 0.6 min  gpu0 0% 10.8/15G 76C | gpu1 100% 10.0/15G 70C\n"}
+,{"stream_name":"stdout","time":24066.703340633,"data":"[142 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":24186.705917342,"data":"[144 min] Loading weights:   0%|          | 0/760 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":24306.713871879,"data":"[146 min] 25/596  1.60s/q  eta 15.2 min  gpu0 0% 10.2/15G 79C | gpu1 100% 9.3/15G 74C\n"}
+,{"stream_name":"stdout","time":24426.707914097,"data":"[148 min] 100/596  1.56s/q  eta 12.9 min  gpu0 0% 10.3/15G 76C | gpu1 100% 9.5/15G 70C\n"}
+,{"stream_name":"stdout","time":24546.709512096,"data":"[150 min] 175/596  1.58s/q  eta 11.1 min  gpu0 0% 10.5/15G 76C | gpu1 100% 9.6/15G 70C\n"}
+,{"stream_name":"stdout","time":24666.711230901,"data":"[152 min] 250/596  1.57s/q  eta 9.0 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":24786.712931654,"data":"[154 min] 325/596  1.57s/q  eta 7.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":24906.71418405,"data":"[156 min] 400/596  1.57s/q  eta 5.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":25026.715759615,"data":"[158 min] 475/596  1.56s/q  eta 3.1 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 70C\n"}
+,{"stream_name":"stdout","time":25146.722621565,"data":"[160 min] 550/596  1.56s/q  eta 1.2 min  gpu0 0% 10.6/15G 76C | gpu1 100% 9.8/15G 69C\n"}
+,{"stream_name":"stdout","time":25266.719848601,"data":"[162 min] why       0.000      1\n"}
+,{"stream_name":"stdout","time":25266.720976893,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":25266.720999514,"data":"ACCURACY 0.6980  (n=596)\n"}
+,{"stream_name":"stdout","time":25266.721005415,"data":"done in 162 min\n"}
+,{"stream_name":"stdout","time":25276.259249757,"data":"stacker rows: 596  features: ['ho_l8b.csv', 'ho_l4kb.csv', 'ho_q35_9b.csv', 'text']\r\n"}
+,{"stream_name":"stdout","time":25276.259287807,"data":"  ho_l8b.csv                   alone acc 0.7114\r\n"}
+,{"stream_name":"stdout","time":25276.259292791,"data":"  ho_l4kb.csv                  alone acc 0.6930\r\n"}
+,{"stream_name":"stdout","time":25276.259297031,"data":"  ho_q35_9b.csv                alone acc 0.6980\r\n"}
+,{"stream_name":"stdout","time":25276.259301258,"data":"  text                         alone acc 0.3758\r\n"}
+,{"stream_name":"stdout","time":25276.40990884,"data":"STACK CV ACC 0.7567 (+-0.0072)\r\n"}
+,{"stream_name":"stdout","time":25276.409943847,"data":"weights: {'ho_l8b.csv': np.float64(0.348), 'ho_l4kb.csv': np.float64(0.4), 'ho_q35_9b.csv': np.float64(0.648), 'text': np.float64(0.184)} bias [2.17]\r\n"}
+,{"stream_name":"stdout","time":25276.409950421,"data":"wrote submission.csv (3947 rows); letter dist: {'B': 0.236, 'C': 0.218, 'A': 0.198, 'D': 0.186, 'E': 0.161}\r\n"}
+,{"stream_name":"stdout","time":25278.177211757,"data":"stacker rows: 596  features: ['ho_l8b.csv', 'ho_l4kb.csv', 'ho_q35_9b.csv']\r\n"}
+,{"stream_name":"stdout","time":25278.177245062,"data":"  ho_l8b.csv                   alone acc 0.7114\r\n"}
+,{"stream_name":"stdout","time":25278.177251217,"data":"  ho_l4kb.csv                  alone acc 0.6930\r\n"}
+,{"stream_name":"stdout","time":25278.17725562,"data":"  ho_q35_9b.csv                alone acc 0.6980\r\n"}
+,{"stream_name":"stdout","time":25278.331676242,"data":"STACK CV ACC 0.7346 (+-0.0078)\r\n"}
+,{"stream_name":"stdout","time":25278.331710838,"data":"weights: {'ho_l8b.csv': np.float64(0.366), 'ho_l4kb.csv': np.float64(0.43), 'ho_q35_9b.csv': np.float64(0.64)} bias [1.879]\r\n"}
+,{"stream_name":"stdout","time":25278.331717411,"data":"wrote submission_robust.csv (3947 rows); letter dist: {'B': 0.236, 'C': 0.22, 'A': 0.194, 'D': 0.185, 'E': 0.165}\r\n"}
+,{"stream_name":"stdout","time":25278.632484355,"data":"ho_l4kb.csv    holdout acc 0.6930\n"}
+,{"stream_name":"stdout","time":25278.672669076,"data":"ho_l8b.csv     holdout acc 0.7114\n"}
+,{"stream_name":"stdout","time":25278.672699231,"data":"ho_q35_9b.csv  holdout acc 0.6980\n"}
+,{"stream_name":"stdout","time":25278.672703834,"data":"id,answer\r\n"}
+,{"stream_name":"stdout","time":25278.672708879,"data":"test_00001,A\r\n"}
+,{"stream_name":"stdout","time":25278.672715337,"data":"test_00002,E\r\n"}
+,{"stream_name":"stdout","time":25278.672718279,"data":"  3948 submission.csv\r\n"}
+,{"stream_name":"stdout","time":25278.672734076,"data":"  3948 submission_no9b.csv\r\n"}
+,{"stream_name":"stdout","time":25278.67273799,"data":"  3948 submission_robust.csv\r\n"}
+,{"stream_name":"stdout","time":25278.672741493,"data":" 11844 total\r\n"}
+,{"stream_name":"stderr","time":25282.764457853,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25282.764500779,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25282.968446925,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25282.968482144,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":25283.774270216,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":25283.881853206,"data":"[NbConvertApp] Writing 73853 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":25286.402347688,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25287.241785478,"data":"[NbConvertApp] Writing 472424 bytes to __results__.html\n"}
+]
