@@ -1,6 +1,6 @@
 # RUET CSE Fest 2K27 Datathon (অন্বেষণ): Bangla Visual MCQ
 
-Private working repository. See [PLAN.md](PLAN.md) for the plan and current results.
+Private working repository. [NEXT_STEPS.md](NEXT_STEPS.md): what is running, every measured result. [PLAN.md](PLAN.md): team plan (Bangla).
 
 ## Layout
 | Path | What |
@@ -8,7 +8,7 @@ Private working repository. See [PLAN.md](PLAN.md) for the plan and current resu
 | `analysis/` | Dataset EDA, blind baselines, Step A and holdout analyses |
 | `kaggle/` | `vlm_score.py` (VLM letter scoring), `train_lora.py` (LoRA fine-tune), `stack.py` (stacking), `kb.py` (Wikipedia retrieval), `push_*` (Kaggle notebooks, built with `tools/mknb.py`) |
 | `knowledge/` | Offline knowledge base from Bangla Wikipedia (split parts) and its download script |
-| `results_*` | Validation and holdout outputs from Kaggle runs |
+| `results_*`, `submissions/` | Validation, holdout and test outputs from Kaggle runs; submitted CSVs |
 | `data/` | Competition dataset as a zip split into 90 MB parts |
 | `competition_pages/` | Competition rules and description (Kaggle API) |
 

@@ -1,0 +1,169 @@
+[{"stream_name":"stderr","time":7.07450583,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.07454684,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.074568597,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.074573414,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.622246263,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.622277778,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.62228141,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.622284415,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.911045478,"data":"5 wheels: ['accelerate-1.16.0-py3-none-any.whl', 'bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl', 'huggingface_hub-2.6.0-py3-none-any.whl', 'peft-0.21.2-py3-none-any.whl', 'transformers-5.26.0-py3-none-any.whl']\n"}
+,{"stream_name":"stdout","time":46.48854204,"data":"torch 2.11.0+cu130 transformers 5.26.0 bnb 0.50.2 peft 0.21.2 GPUs 2\n"}
+,{"stream_name":"stdout","time":46.4885712,"data":"name, memory.total [MiB]\r\n"}
+,{"stream_name":"stdout","time":46.488577923,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":46.488586523,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":46.608602046,"data":"Writing vlm_score.py\n"}
+,{"stream_name":"stdout","time":50.909478337,"data":"DATA  /kaggle/input/competitions/ruet-cse-fest-2-k-27-datathon\n"}
+,{"stream_name":"stdout","time":50.909504783,"data":"SRC   /kaggle/input/models/google/gemma-4/transformers/gemma-4-31b-it/1\n"}
+,{"stream_name":"stdout","time":50.909512359,"data":"AG    /kaggle/input/notebooks/jubayerahmedsojib/ruet-g4-ft-3c/lora_g4/epoch1\n"}
+,{"stream_name":"stdout","time":718.527886827,"data":"[background] copied 10 Gemma files in 668s\n"}
+,{"stream_name":"stdout","time":718.737083902,"data":"overlay         8.0T  5.6T  2.4T  70% /\r\n"}
+,{"stream_name":"stdout","time":848.22999849,"data":"[2 min] Loading weights:  26%|██▌       | 307/1188 [01:37\u003c03:13,  4.55it/s]\n"}
+,{"stream_name":"stdout","time":968.233330166,"data":"[4 min] Loading weights:  62%|██████▏   | 735/1188 [03:37\u003c01:44,  4.35it/s]\n"}
+,{"stream_name":"stdout","time":1088.234464679,"data":"[6 min]   warnings.warn(\n"}
+,{"stream_name":"stdout","time":1208.236935059,"data":"[8 min] 50/3947  3.94s/q  eta 256.1 min  gpu0 5% 11.9/15G 77C | gpu1 100% 7.8/15G 70C  fp16-overflow redo 0/50\n"}
+,{"stream_name":"stdout","time":1328.238426551,"data":"[10 min] 75/3947  3.93s/q  eta 253.5 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/75\n"}
+,{"stream_name":"stdout","time":1448.239735115,"data":"[12 min] 100/3947  3.92s/q  eta 251.5 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/100\n"}
+,{"stream_name":"stdout","time":1568.241213365,"data":"[14 min] 125/3947  3.92s/q  eta 249.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/125\n"}
+,{"stream_name":"stdout","time":1688.242853477,"data":"[16 min] 150/3947  3.91s/q  eta 247.6 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/150\n"}
+,{"stream_name":"stdout","time":1808.24467441,"data":"[18 min] 200/3947  3.91s/q  eta 243.9 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/200\n"}
+,{"stream_name":"stdout","time":1928.247165624,"data":"[20 min] 225/3947  3.91s/q  eta 242.3 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/225\n"}
+,{"stream_name":"stdout","time":2048.248666187,"data":"[22 min] 250/3947  3.91s/q  eta 240.7 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/250\n"}
+,{"stream_name":"stdout","time":2168.25062526,"data":"[24 min] 275/3947  3.91s/q  eta 239.0 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/275\n"}
+,{"stream_name":"stdout","time":2288.252279503,"data":"[26 min] 325/3947  3.90s/q  eta 235.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/325\n"}
+,{"stream_name":"stdout","time":2408.254274178,"data":"[28 min] 350/3947  3.90s/q  eta 234.1 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/350\n"}
+,{"stream_name":"stdout","time":2528.257755914,"data":"[30 min] 375/3947  3.90s/q  eta 232.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/375\n"}
+,{"stream_name":"stdout","time":2648.25880572,"data":"[32 min] 400/3947  3.90s/q  eta 230.8 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/400\n"}
+,{"stream_name":"stdout","time":2768.258950882,"data":"[34 min] 450/3947  3.90s/q  eta 227.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/450\n"}
+,{"stream_name":"stdout","time":2888.261658356,"data":"[36 min] 475/3947  3.90s/q  eta 225.8 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/475\n"}
+,{"stream_name":"stdout","time":3008.26343363,"data":"[38 min] 500/3947  3.90s/q  eta 224.1 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/500\n"}
+,{"stream_name":"stdout","time":3128.265323876,"data":"[40 min] 525/3947  3.90s/q  eta 222.5 min  gpu0 0% 11.9/15G 76C | gpu1 98% 7.8/15G 67C  fp16-overflow redo 0/525\n"}
+,{"stream_name":"stdout","time":3248.268508225,"data":"[42 min] 575/3947  3.90s/q  eta 219.2 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/575\n"}
+,{"stream_name":"stdout","time":3368.266964785,"data":"[44 min] 600/3947  3.90s/q  eta 217.6 min  gpu0 5% 11.9/15G 75C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/600\n"}
+,{"stream_name":"stdout","time":3488.268583525,"data":"[46 min] 625/3947  3.90s/q  eta 215.9 min  gpu0 0% 11.9/15G 77C | gpu1 96% 7.8/15G 67C  fp16-overflow redo 0/625\n"}
+,{"stream_name":"stdout","time":3608.270318337,"data":"[48 min] 650/3947  3.90s/q  eta 214.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/650\n"}
+,{"stream_name":"stdout","time":3728.274209471,"data":"[50 min] 675/3947  3.90s/q  eta 212.7 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/675\n"}
+,{"stream_name":"stdout","time":3848.273683293,"data":"[52 min] 725/3947  3.90s/q  eta 209.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/725\n"}
+,{"stream_name":"stdout","time":3968.275059679,"data":"[54 min] 750/3947  3.90s/q  eta 207.8 min  gpu0 0% 11.9/15G 77C | gpu1 78% 7.8/15G 67C  fp16-overflow redo 0/750\n"}
+,{"stream_name":"stdout","time":4088.27865122,"data":"[56 min] 775/3947  3.90s/q  eta 206.2 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/775\n"}
+,{"stream_name":"stdout","time":4208.27860742,"data":"[58 min] 800/3947  3.90s/q  eta 204.6 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/800\n"}
+,{"stream_name":"stdout","time":4328.280013449,"data":"[60 min] 850/3947  3.90s/q  eta 201.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/850\n"}
+,{"stream_name":"stdout","time":4448.283551723,"data":"[62 min] 875/3947  3.90s/q  eta 199.7 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 67C  fp16-overflow redo 0/875\n"}
+,{"stream_name":"stdout","time":4568.283242813,"data":"[64 min] 900/3947  3.90s/q  eta 198.1 min  gpu0 1% 11.9/15G 76C | gpu1 99% 7.8/15G 68C  fp16-overflow redo 0/900\n"}
+,{"stream_name":"stdout","time":4688.285175717,"data":"[66 min] 925/3947  3.90s/q  eta 196.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/925\n"}
+,{"stream_name":"stdout","time":4808.286851725,"data":"[68 min] 950/3947  3.90s/q  eta 194.9 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/950\n"}
+,{"stream_name":"stdout","time":4928.296936383,"data":"[70 min] 1000/3947  3.90s/q  eta 191.6 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1000\n"}
+,{"stream_name":"stdout","time":5048.29070504,"data":"[72 min] 1025/3947  3.90s/q  eta 190.1 min  gpu0 5% 11.9/15G 76C | gpu1 89% 7.8/15G 68C  fp16-overflow redo 0/1025\n"}
+,{"stream_name":"stdout","time":5168.293517293,"data":"[74 min] 1050/3947  3.90s/q  eta 188.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1050\n"}
+,{"stream_name":"stdout","time":5288.293821893,"data":"[76 min] 1075/3947  3.90s/q  eta 186.9 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1075\n"}
+,{"stream_name":"stdout","time":5408.296563568,"data":"[78 min] 1125/3947  3.90s/q  eta 183.6 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1125\n"}
+,{"stream_name":"stdout","time":5528.296647194,"data":"[80 min] 1150/3947  3.90s/q  eta 182.0 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1150\n"}
+,{"stream_name":"stdout","time":5648.299711719,"data":"[82 min] 1175/3947  3.90s/q  eta 180.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1175\n"}
+,{"stream_name":"stdout","time":5768.300100982,"data":"[84 min] 1200/3947  3.91s/q  eta 178.8 min  gpu0 5% 11.9/15G 77C | gpu1 94% 7.8/15G 69C  fp16-overflow redo 0/1200\n"}
+,{"stream_name":"stdout","time":5888.301761334,"data":"[86 min] 1250/3947  3.91s/q  eta 175.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1250\n"}
+,{"stream_name":"stdout","time":6008.307390304,"data":"[88 min] 1275/3947  3.91s/q  eta 173.9 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1275\n"}
+,{"stream_name":"stdout","time":6128.309050972,"data":"[90 min] 1300/3947  3.90s/q  eta 172.3 min  gpu0 3% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1300\n"}
+,{"stream_name":"stdout","time":6248.308664676,"data":"[92 min] 1325/3947  3.90s/q  eta 170.6 min  gpu0 0% 11.9/15G 77C | gpu1 90% 7.8/15G 68C  fp16-overflow redo 0/1325\n"}
+,{"stream_name":"stdout","time":6368.310004777,"data":"[94 min] 1350/3947  3.90s/q  eta 169.0 min  gpu0 5% 11.9/15G 76C | gpu1 89% 7.8/15G 68C  fp16-overflow redo 0/1350\n"}
+,{"stream_name":"stdout","time":6488.311792337,"data":"[96 min] 1400/3947  3.90s/q  eta 165.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1400\n"}
+,{"stream_name":"stdout","time":6608.311424317,"data":"[98 min] 1425/3947  3.90s/q  eta 164.1 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1425\n"}
+,{"stream_name":"stdout","time":6728.313273315,"data":"[100 min] 1450/3947  3.90s/q  eta 162.4 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1450\n"}
+,{"stream_name":"stdout","time":6848.315164225,"data":"[102 min] 1475/3947  3.90s/q  eta 160.8 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1475\n"}
+,{"stream_name":"stdout","time":6968.316612804,"data":"[104 min] 1525/3947  3.90s/q  eta 157.6 min  gpu0 0% 11.9/15G 75C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1525\n"}
+,{"stream_name":"stdout","time":7088.320017017,"data":"[106 min] 1550/3947  3.90s/q  eta 155.9 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1550\n"}
+,{"stream_name":"stdout","time":7208.321742492,"data":"[108 min] 1575/3947  3.90s/q  eta 154.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1575\n"}
+,{"stream_name":"stdout","time":7328.322311487,"data":"[110 min] 1600/3947  3.90s/q  eta 152.7 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1600\n"}
+,{"stream_name":"stdout","time":7448.323964508,"data":"[112 min] 1650/3947  3.90s/q  eta 149.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1650\n"}
+,{"stream_name":"stdout","time":7568.325445979,"data":"[114 min] 1675/3947  3.90s/q  eta 147.8 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1675\n"}
+,{"stream_name":"stdout","time":7688.327193995,"data":"[116 min] 1700/3947  3.90s/q  eta 146.2 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1700\n"}
+,{"stream_name":"stdout","time":7808.329105826,"data":"[118 min] 1725/3947  3.90s/q  eta 144.5 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1725\n"}
+,{"stream_name":"stdout","time":7928.331218624,"data":"[120 min] 1750/3947  3.90s/q  eta 142.9 min  gpu0 0% 11.9/15G 77C | gpu1 96% 7.8/15G 69C  fp16-overflow redo 0/1750\n"}
+,{"stream_name":"stdout","time":8048.332715255,"data":"[122 min] 1800/3947  3.90s/q  eta 139.6 min  gpu0 0% 11.9/15G 76C | gpu1 96% 7.8/15G 68C  fp16-overflow redo 0/1800\n"}
+,{"stream_name":"stdout","time":8168.336227656,"data":"[124 min] 1825/3947  3.90s/q  eta 138.0 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/1825\n"}
+,{"stream_name":"stdout","time":8288.335936968,"data":"[126 min] 1850/3947  3.90s/q  eta 136.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1850\n"}
+,{"stream_name":"stdout","time":8408.338237669,"data":"[128 min] 1875/3947  3.90s/q  eta 134.7 min  gpu0 2% 11.9/15G 76C | gpu1 80% 7.8/15G 68C  fp16-overflow redo 0/1875\n"}
+,{"stream_name":"stdout","time":8528.339603521,"data":"[130 min] 1925/3947  3.90s/q  eta 131.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1925\n"}
+,{"stream_name":"stdout","time":8648.343304929,"data":"[132 min] 1950/3947  3.90s/q  eta 129.9 min  gpu0 0% 11.9/15G 76C | gpu1 86% 7.8/15G 68C  fp16-overflow redo 0/1950\n"}
+,{"stream_name":"stdout","time":8768.345021668,"data":"[134 min] 1975/3947  3.90s/q  eta 128.2 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/1975\n"}
+,{"stream_name":"stdout","time":8888.344896192,"data":"[136 min]   warnings.warn(\n"}
+,{"stream_name":"stdout","time":9008.346894017,"data":"[138 min] 2050/3947  3.90s/q  eta 123.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2050\n"}
+,{"stream_name":"stdout","time":9128.348374358,"data":"[140 min] 2075/3947  3.90s/q  eta 121.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2075\n"}
+,{"stream_name":"stdout","time":9248.350147166,"data":"[142 min] 2100/3947  3.90s/q  eta 120.1 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2100\n"}
+,{"stream_name":"stdout","time":9368.354082012,"data":"[144 min] 2125/3947  3.90s/q  eta 118.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2125\n"}
+,{"stream_name":"stdout","time":9488.353597607,"data":"[146 min] 2150/3947  3.90s/q  eta 116.8 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2150\n"}
+,{"stream_name":"stdout","time":9608.355419767,"data":"[148 min] 2200/3947  3.90s/q  eta 113.6 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2200\n"}
+,{"stream_name":"stdout","time":9728.359162476,"data":"[150 min] 2225/3947  3.90s/q  eta 111.9 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2225\n"}
+,{"stream_name":"stdout","time":9848.358703808,"data":"[152 min] 2250/3947  3.90s/q  eta 110.3 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2250\n"}
+,{"stream_name":"stdout","time":9968.362821317,"data":"[154 min] 2275/3947  3.90s/q  eta 108.7 min  gpu0 0% 11.9/15G 77C | gpu1 89% 7.8/15G 68C  fp16-overflow redo 0/2275\n"}
+,{"stream_name":"stdout","time":10088.364232413,"data":"[156 min] 2325/3947  3.90s/q  eta 105.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2325\n"}
+,{"stream_name":"stdout","time":10208.364408999,"data":"[158 min] 2350/3947  3.90s/q  eta 103.8 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2350\n"}
+,{"stream_name":"stdout","time":10328.365892975,"data":"[160 min] 2375/3947  3.90s/q  eta 102.2 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2375\n"}
+,{"stream_name":"stdout","time":10448.367074725,"data":"[162 min] 2400/3947  3.90s/q  eta 100.6 min  gpu0 0% 11.9/15G 75C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2400\n"}
+,{"stream_name":"stdout","time":10568.369164699,"data":"[164 min] 2450/3947  3.90s/q  eta 97.3 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2450\n"}
+,{"stream_name":"stdout","time":10688.370282545,"data":"[166 min] 2475/3947  3.90s/q  eta 95.7 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2475\n"}
+,{"stream_name":"stdout","time":10808.372178697,"data":"[168 min] 2500/3947  3.90s/q  eta 94.0 min  gpu0 5% 11.9/15G 75C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2500\n"}
+,{"stream_name":"stdout","time":10928.376580398,"data":"[170 min] 2525/3947  3.90s/q  eta 92.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/2525\n"}
+,{"stream_name":"stdout","time":11048.37569753,"data":"[172 min] 2575/3947  3.90s/q  eta 89.2 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/2575\n"}
+,{"stream_name":"stdout","time":11168.37990028,"data":"[174 min] 2600/3947  3.90s/q  eta 87.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2600\n"}
+,{"stream_name":"stdout","time":11288.38200876,"data":"[176 min] 2625/3947  3.90s/q  eta 85.9 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2625\n"}
+,{"stream_name":"stdout","time":11408.389657424,"data":"[178 min] 2650/3947  3.90s/q  eta 84.3 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2650\n"}
+,{"stream_name":"stdout","time":11528.388539412,"data":"[180 min] 2675/3947  3.90s/q  eta 82.7 min  gpu0 0% 11.9/15G 75C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2675\n"}
+,{"stream_name":"stdout","time":11648.390714009,"data":"[182 min] 2725/3947  3.90s/q  eta 79.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2725\n"}
+,{"stream_name":"stdout","time":11768.388673419,"data":"[184 min] 2750/3947  3.90s/q  eta 77.8 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2750\n"}
+,{"stream_name":"stdout","time":11888.390458261,"data":"[186 min] 2775/3947  3.90s/q  eta 76.2 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2775\n"}
+,{"stream_name":"stdout","time":12008.392283387,"data":"[188 min] 2800/3947  3.90s/q  eta 74.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2800\n"}
+,{"stream_name":"stdout","time":12128.394034294,"data":"[190 min] 2850/3947  3.90s/q  eta 71.3 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/2850\n"}
+,{"stream_name":"stdout","time":12248.395569514,"data":"[192 min] 2875/3947  3.90s/q  eta 69.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2875\n"}
+,{"stream_name":"stdout","time":12368.39743845,"data":"[194 min] 2900/3947  3.90s/q  eta 68.0 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2900\n"}
+,{"stream_name":"stdout","time":12488.398965142,"data":"[196 min] 2925/3947  3.90s/q  eta 66.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/2925\n"}
+,{"stream_name":"stdout","time":12608.400907322,"data":"[198 min] 2975/3947  3.90s/q  eta 63.2 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/2975\n"}
+,{"stream_name":"stdout","time":12728.402877186,"data":"[200 min] 3000/3947  3.90s/q  eta 61.5 min  gpu0 2% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3000\n"}
+,{"stream_name":"stdout","time":12848.404665948,"data":"[202 min] 3025/3947  3.90s/q  eta 59.9 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3025\n"}
+,{"stream_name":"stdout","time":12968.406463214,"data":"[204 min] 3050/3947  3.90s/q  eta 58.3 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3050\n"}
+,{"stream_name":"stdout","time":13088.410580396,"data":"[206 min] 3075/3947  3.90s/q  eta 56.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3075\n"}
+,{"stream_name":"stdout","time":13208.409678915,"data":"[208 min] 3125/3947  3.90s/q  eta 53.4 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3125\n"}
+,{"stream_name":"stdout","time":13328.411266969,"data":"[210 min] 3150/3947  3.90s/q  eta 51.8 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 69C  fp16-overflow redo 0/3150\n"}
+,{"stream_name":"stdout","time":13448.412988894,"data":"[212 min] 3175/3947  3.90s/q  eta 50.2 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3175\n"}
+,{"stream_name":"stdout","time":13568.41721162,"data":"[214 min] 3200/3947  3.90s/q  eta 48.5 min  gpu0 0% 11.9/15G 77C | gpu1 98% 7.8/15G 68C  fp16-overflow redo 0/3200\n"}
+,{"stream_name":"stdout","time":13688.416542001,"data":"[216 min] 3250/3947  3.90s/q  eta 45.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3250\n"}
+,{"stream_name":"stdout","time":13808.418224811,"data":"[218 min] 3275/3947  3.90s/q  eta 43.7 min  gpu0 5% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3275\n"}
+,{"stream_name":"stdout","time":13928.420073995,"data":"[220 min] 3300/3947  3.90s/q  eta 42.0 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 68C  fp16-overflow redo 0/3300\n"}
+,{"stream_name":"stdout","time":14048.421309016,"data":"[222 min] 3325/3947  3.90s/q  eta 40.4 min  gpu0 0% 11.9/15G 77C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3325\n"}
+,{"stream_name":"stdout","time":14168.425933385,"data":"[224 min] 3375/3947  3.90s/q  eta 37.2 min  gpu0 0% 11.9/15G 77C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3375\n"}
+,{"stream_name":"stdout","time":14288.427742947,"data":"[226 min] 3400/3947  3.90s/q  eta 35.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3400\n"}
+,{"stream_name":"stdout","time":14408.428926946,"data":"[228 min] 3425/3947  3.90s/q  eta 33.9 min  gpu0 0% 11.9/15G 76C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3425\n"}
+,{"stream_name":"stdout","time":14528.435556177,"data":"[230 min] 3450/3947  3.90s/q  eta 32.3 min  gpu0 5% 11.9/15G 76C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3450\n"}
+,{"stream_name":"stdout","time":14648.434260845,"data":"[232 min] 3475/3947  3.90s/q  eta 30.7 min  gpu0 0% 11.9/15G 75C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3475\n"}
+,{"stream_name":"stdout","time":14768.43560581,"data":"[234 min] 3525/3947  3.90s/q  eta 27.4 min  gpu0 0% 11.9/15G 77C | gpu1 84% 8.0/15G 67C  fp16-overflow redo 0/3525\n"}
+,{"stream_name":"stdout","time":14888.437188034,"data":"[236 min] 3550/3947  3.90s/q  eta 25.8 min  gpu0 0% 11.9/15G 76C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3550\n"}
+,{"stream_name":"stdout","time":15008.435494108,"data":"[238 min] 3575/3947  3.90s/q  eta 24.2 min  gpu0 0% 11.9/15G 75C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3575\n"}
+,{"stream_name":"stdout","time":15128.437395852,"data":"[240 min] 3600/3947  3.90s/q  eta 22.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3600\n"}
+,{"stream_name":"stdout","time":15248.442333061,"data":"[242 min] 3650/3947  3.90s/q  eta 19.3 min  gpu0 0% 11.9/15G 76C | gpu1 91% 8.0/15G 67C  fp16-overflow redo 0/3650\n"}
+,{"stream_name":"stdout","time":15368.441506312,"data":"[244 min] 3675/3947  3.90s/q  eta 17.7 min  gpu0 0% 11.9/15G 77C | gpu1 100% 8.0/15G 68C  fp16-overflow redo 0/3675\n"}
+,{"stream_name":"stdout","time":15488.443151513,"data":"[246 min] 3700/3947  3.90s/q  eta 16.0 min  gpu0 0% 11.9/15G 76C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3700\n"}
+,{"stream_name":"stdout","time":15608.451316564,"data":"[248 min] 3725/3947  3.90s/q  eta 14.4 min  gpu0 0% 11.9/15G 76C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3725\n"}
+,{"stream_name":"stdout","time":15728.450074559,"data":"[250 min] 3775/3947  3.90s/q  eta 11.2 min  gpu0 0% 11.9/15G 76C | gpu1 98% 8.0/15G 67C  fp16-overflow redo 0/3775\n"}
+,{"stream_name":"stdout","time":15848.448258971,"data":"[252 min] 3800/3947  3.90s/q  eta 9.5 min  gpu0 5% 11.9/15G 76C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3800\n"}
+,{"stream_name":"stdout","time":15968.450109663,"data":"[254 min] 3825/3947  3.90s/q  eta 7.9 min  gpu0 0% 11.9/15G 77C | gpu1 97% 8.0/15G 68C  fp16-overflow redo 0/3825\n"}
+,{"stream_name":"stdout","time":16088.452247352,"data":"[256 min] 3850/3947  3.90s/q  eta 6.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3850\n"}
+,{"stream_name":"stdout","time":16208.457421486,"data":"[258 min] 3900/3947  3.90s/q  eta 3.1 min  gpu0 0% 11.9/15G 77C | gpu1 98% 8.0/15G 68C  fp16-overflow redo 0/3900\n"}
+,{"stream_name":"stdout","time":16328.456244721,"data":"[260 min] 3925/3947  3.90s/q  eta 1.4 min  gpu0 0% 11.9/15G 75C | gpu1 100% 8.0/15G 67C  fp16-overflow redo 0/3925\n"}
+,{"stream_name":"stdout","time":16448.458856574,"data":"[262 min] 3947/3947  3.90s/q  eta 0.0 min  gpu0 0% 11.9/15G 77C | gpu1 92% 8.0/15G 68C  fp16-overflow redo 0/3947\n"}
+,{"stream_name":"stdout","time":16448.459744254,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3314: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.\n"}
+,{"stream_name":"stdout","time":16448.459800664,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":16448.45980886,"data":"/usr/local/lib/python3.13/dist-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images\n"}
+,{"stream_name":"stdout","time":16448.459813632,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":16448.45981779,"data":"done in 262 min (notebook 4.57 h)\n"}
+,{"stream_name":"stdout","time":16448.972923921,"data":"submission.csv ok  letters {'B': 0.223, 'A': 0.218, 'C': 0.199, 'D': 0.188, 'E': 0.172}\n"}
+,{"stream_name":"stdout","time":16448.972971063,"data":"id,answer\r\n"}
+,{"stream_name":"stdout","time":16448.972977809,"data":"test_00001,C\r\n"}
+,{"stream_name":"stdout","time":16448.972982781,"data":"test_00002,E\r\n"}
+,{"stream_name":"stdout","time":16449.07539581,"data":"NOTEBOOK TIME 4.57 h  (single session, Internet off, 2x T4)\n"}
+,{"stream_name":"stderr","time":16456.479580456,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16456.479627917,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16456.700149641,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16456.70019207,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16457.574039977,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16457.667088602,"data":"[NbConvertApp] Writing 46374 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":16460.237671254,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16461.051958776,"data":"[NbConvertApp] Writing 399376 bytes to __results__.html\n"}
+]

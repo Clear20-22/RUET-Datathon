@@ -1,0 +1,56 @@
+[{"stream_name":"stderr","time":8.10598498,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.10603175,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.106036243,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.106038764,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.729260096,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.729293303,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.729298992,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.729302857,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.07533217,"data":"5 wheels: ['accelerate-1.16.0-py3-none-any.whl', 'bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl', 'huggingface_hub-2.6.0-py3-none-any.whl', 'peft-0.21.2-py3-none-any.whl', 'transformers-5.26.0-py3-none-any.whl']\n"}
+,{"stream_name":"stdout","time":52.618621741,"data":"torch 2.11.0+cu130 transformers 5.26.0 bnb 0.50.2 peft 0.21.2 GPUs 2\n"}
+,{"stream_name":"stdout","time":52.61865654,"data":"name, memory.total [MiB]\r\n"}
+,{"stream_name":"stdout","time":52.618664394,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":52.618686824,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":52.74038813,"data":"Writing vlm_score.py\n"}
+,{"stream_name":"stdout","time":56.527890421,"data":"DATA  /kaggle/input/competitions/ruet-cse-fest-2-k-27-datathon\n"}
+,{"stream_name":"stdout","time":56.527930745,"data":"SRC   /kaggle/input/models/google/gemma-4/transformers/gemma-4-31b-it/1\n"}
+,{"stream_name":"stdout","time":56.527935637,"data":"AG    /kaggle/input/notebooks/jubayerahmedsojib/ruet-g4-ft-3c/lora_g4/epoch1\n"}
+,{"stream_name":"stdout","time":717.821750277,"data":"[background] copied 10 Gemma files in 661s\n"}
+,{"stream_name":"stdout","time":718.291478612,"data":"overlay         8.0T  5.6T  2.4T  70% /\r\n"}
+,{"stream_name":"stdout","time":841.980970276,"data":"[2 min] Loading weights:  24%|██▍       | 291/1188 [01:32\u003c03:08,  4.77it/s]\n"}
+,{"stream_name":"stdout","time":961.990730837,"data":"[4 min] Loading weights:  60%|██████    | 718/1188 [03:32\u003c01:42,  4.57it/s]\n"}
+,{"stream_name":"stdout","time":1081.990620256,"data":"[6 min]   warnings.warn(\n"}
+,{"stream_name":"stdout","time":1201.992125029,"data":"[8 min] 25/596  3.85s/q  eta 36.6 min  gpu0 0% 11.9/15G 74C | gpu1 69% 7.8/15G 76C  fp16-overflow redo 0/25\n"}
+,{"stream_name":"stdout","time":1321.995243651,"data":"[10 min] 75/596  3.99s/q  eta 34.6 min  gpu0 0% 11.9/15G 76C | gpu1 99% 7.8/15G 78C  fp16-overflow redo 0/75\n"}
+,{"stream_name":"stdout","time":1441.997482543,"data":"[12 min] 100/596  4.01s/q  eta 33.1 min  gpu0 6% 11.9/15G 77C | gpu1 97% 7.8/15G 76C  fp16-overflow redo 0/100\n"}
+,{"stream_name":"stdout","time":1561.997947151,"data":"[14 min] 125/596  4.02s/q  eta 31.5 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/125\n"}
+,{"stream_name":"stdout","time":1681.999475628,"data":"[16 min] 150/596  4.03s/q  eta 29.9 min  gpu0 6% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/150\n"}
+,{"stream_name":"stdout","time":1802.001349171,"data":"[18 min] 175/596  4.03s/q  eta 28.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 78C  fp16-overflow redo 0/175\n"}
+,{"stream_name":"stdout","time":1922.00325559,"data":"[20 min] 225/596  4.04s/q  eta 25.0 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/225\n"}
+,{"stream_name":"stdout","time":2042.004975067,"data":"[22 min] 250/596  4.04s/q  eta 23.3 min  gpu0 6% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/250\n"}
+,{"stream_name":"stdout","time":2162.008832287,"data":"[24 min] 275/596  4.04s/q  eta 21.6 min  gpu0 0% 11.9/15G 77C | gpu1 93% 7.8/15G 77C  fp16-overflow redo 0/275\n"}
+,{"stream_name":"stdout","time":2282.009528465,"data":"[26 min] 300/596  4.04s/q  eta 20.0 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/300\n"}
+,{"stream_name":"stdout","time":2402.011287478,"data":"[28 min] 325/596  4.05s/q  eta 18.3 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/325\n"}
+,{"stream_name":"stdout","time":2522.012093112,"data":"[30 min] 350/596  4.05s/q  eta 16.6 min  gpu0 6% 11.9/15G 77C | gpu1 100% 7.8/15G 78C  fp16-overflow redo 0/350\n"}
+,{"stream_name":"stdout","time":2642.01465801,"data":"[32 min] 400/596  4.05s/q  eta 13.2 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/400\n"}
+,{"stream_name":"stdout","time":2762.016123858,"data":"[34 min] 425/596  4.05s/q  eta 11.5 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/425\n"}
+,{"stream_name":"stdout","time":2882.019157529,"data":"[36 min] 450/596  4.05s/q  eta 9.9 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/450\n"}
+,{"stream_name":"stdout","time":3002.022102428,"data":"[38 min] 475/596  4.05s/q  eta 8.2 min  gpu0 0% 11.9/15G 76C | gpu1 83% 7.8/15G 78C  fp16-overflow redo 0/475\n"}
+,{"stream_name":"stdout","time":3122.020833245,"data":"[40 min] 500/596  4.05s/q  eta 6.5 min  gpu0 0% 11.9/15G 76C | gpu1 100% 7.8/15G 78C  fp16-overflow redo 0/500\n"}
+,{"stream_name":"stdout","time":3242.024464118,"data":"[42 min] 550/596  4.05s/q  eta 3.1 min  gpu0 0% 11.9/15G 77C | gpu1 100% 7.8/15G 77C  fp16-overflow redo 0/550\n"}
+,{"stream_name":"stdout","time":3362.025720967,"data":"[44 min] 575/596  4.05s/q  eta 1.4 min  gpu0 0% 11.9/15G 76C | gpu1 99% 7.8/15G 77C  fp16-overflow redo 0/575\n"}
+,{"stream_name":"stdout","time":3482.026659827,"data":"[46 min] why       1.000      1\n"}
+,{"stream_name":"stdout","time":3482.027747654,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3314: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.\n"}
+,{"stream_name":"stdout","time":3482.027776802,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":3482.027783325,"data":"done in 46 min (notebook 0.96 h)\n"}
+,{"stream_name":"stdout","time":3482.085832775,"data":"ACCURACY 0.8188  (n=596)\r\n"}
+,{"stream_name":"stdout","time":3482.501833178,"data":"NOTEBOOK TIME 0.96 h\n"}
+,{"stream_name":"stderr","time":3489.830617436,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3489.830651652,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3491.899070501,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3491.899119242,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3493.585291173,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3493.665185793,"data":"[NbConvertApp] Writing 31439 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3496.421843239,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3497.367675859,"data":"[NbConvertApp] Writing 386083 bytes to __results__.html\n"}
+]

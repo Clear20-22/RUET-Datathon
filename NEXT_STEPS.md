@@ -1,36 +1,29 @@
 # Runbook: what is running and what to do next
 
-Last updated: 2026-12-08 12:45 (Asia/Dhaka). Compacted on 2026-12-08: old narrative removed, every measured result kept in the tables below. PLAN.md (Bangla) is the team plan; it has not been updated since 6 Dec 01:15.
+Last updated: 2026-12-12 23:10 (Asia/Dhaka). PLAN.md (Bangla) is the team plan.
 
-Deadline **12 Dec 23:59 Dhaka**. GPU quota refreshes **12 Dec 06:00 Dhaka** (00:00 UTC).
+Deadline **12 Dec 23:59 Dhaka**. GPU quota refreshes 19 Dec 06:00 (both accounts ~20 h left).
 
-## Now
+## Now (12 Dec 23:10) - qualifier done
 | Item | State |
 |---|---|
-| Best submission | **Public LB 0.819148** (ref 59465745, 7 Dec 06:28). Gemma-31B zero-shot + LoRA-4B+KB + text stack. Rank 19 at submit time (top 20 go onsite). `ruet-final3` re-made it in ONE 5.52 h session, identical 3947/3947, so it meets the single-session rule. |
-| Plan A chunk 1 | `surayajannatmim/ruet-g4-ft-1b` COMPLETE: ep1 0 -> 920/2380, step 115, 3.04 h, 10.7 s/ex, skipped 0. |
-| Plan A chunk 2 | `jubayerahmedsojib/ruet-g4-ft-2` **RUNNING since 12:05**, resumed at example 920 / step 115 from dataset `jubayerahmedsojib/ruet-g4-ft-partial1`. Deadline 2.55 h, ends ~14:40, expect ~1640/2380. Waiter bk833pglw reports the end. |
-| Plan A chunk 2 result | COMPLETE: 920 -> **1608/2380**, 2.57 h, 11.6 s/ex, skipped 0. Checkpoint copied to friend dataset `surayajannatmim/ruet-g4-ft-partial2` (ready, sizes match); local copies deleted. |
-| Quota left until 12 Dec 06:00 | user ~0.3 h after chunk 2, friend ~0.4 h. Nothing else can run before the refresh. |
+| **Best submission** | **Public LB 0.847011** (12 Dec 23:00). `surayajannatmim/ruet-final4` `submission.csv`: fine-tuned Gemma + LoRA-4B+KB + text stack (holdout CV 0.8389), one Kaggle session 6.59 h, Internet off. Identical to the local preview from the user-account outputs. Copy in `submissions/final4_friend/`. |
+| Fine-tuned Gemma alone | Public LB 0.822188 (12 Dec 21:10). `jubayerahmedsojib/ruet-final4-gemma`, 4.57 h. Holdout 0.8188 (user `ruet-g4ft-holdout` and friend final4 agree). Copy in `submissions/final4_me/`. |
+| Final selection | User to tick 0.8470 + 0.8222 on the Kaggle Submissions page. |
+| Holdout per qtype (FT vs zero-shot) | which 0.812/0.789, what 0.894/0.857, other 0.659/0.707, ocr 0.886/0.800, district 0.143/0.214 (n=14), who 0.8/0.9 (n=10). Stack lifts `other` to 0.78. 27 fixed, 14 broken. |
+| Not used | Stack + LoRA-8B: CV 0.8440 (+0.5, within noise; LoRA-8B test output is from another session, breaks the single-session claim). |
 
-## Next actions
-1. **~14:40 chunk 2 ends.** Check the log: `STOPPED before the deadline at ep1 N/2380`, skipped 0, `lora_g4/partial` ~1.4 GB (adapter 489840816 B, trainer_state ~980 MB).
-2. **Before 12 Dec, prepare (no GPU needed):**
-   - `kaggle/push_g4_ft3` = copy of `push_g4_ft2` with `CHUNK = 3`, `DEADLINE_H` ~3.5 (only to finish the epoch: ~740 ex x 10.7 s = 2.2 h + ~20 min copy/load), id `...-ft-3`. On the user's account: `kernel_sources ["jubayerahmedsojib/ruet-g4-ft-2"]`, drop the partial1 dataset (the glob `/kaggle/input/**/trainer_state.pt` finds the kernel output). At epoch end train_lora.py saves `lora_g4/epoch1` (no eval, `--no-eval`).
-   - The final notebook (`push_final4`, from `push_final3`): fine-tuned Gemma `vlm_score.py --adapter <epoch1> --load-4bit --dtype bf16 --bnb-compute fp16` on holdout (596) + test (3947), LoRA-4B+KB on test, stack fit on the holdout CSVs; write `submission.csv` (stack), `submission_gemma_ft.csv` (fine-tuned Gemma alone). ~6.6 h. The unmerged-LoRA path of `vlm_score.py` is **not yet tested on GPU**: test it with a few questions on the first run that has quota.
-   - Decide which account runs chunk 3 + the final. The final3 inputs (`ruet-final3-inputs`, `ruet-weights-q3vl4b`, wheels) are on the **friend's** account. Option A: chunk 3 + final on the user's account (needs those inputs copied to the user's account). Option B: move chunk 2's partial to a friend dataset before 12 Dec, then chunk 3 + final on the friend's account (no transfer on the deadline day). **User chose B (8 Dec 12:50, "ok friend er account e koro").** A would have meant moving the ~9 GB Qwen3-VL-4B weights too.
-   - READY: `kaggle/push_g4_ft3` -> `surayajannatmim/ruet-g4-ft-3` (CHUNK 3, DEADLINE_H 3.5, datasets friend wheels + `surayajannatmim/ruet-g4-ft-partial2`). Ends with `lora_g4/epoch1` + BEST.txt.
-   - DONE 8 Dec 16:57: `kaggle kernels output jubayerahmedsojib/ruet-g4-ft-2` -> flat folder -> create `surayajannatmim/ruet-g4-ft-partial2` with the friend token. Then the final notebook on the friend account with `kernel_sources` = `ruet-g4-ft-3` + `ruet-weights-q3vl4b`.
-- **READY (8 Dec): `kaggle/push_final4` -> `surayajannatmim/ruet-final4`**, kernel_sources `ruet-weights-q3vl4b` + `ruet-g4-ft-3`, datasets wheels + `ruet-final3-inputs`. Order: LoRA-4B+KB test (Gemma copied meanwhile) -> fine-tuned Gemma holdout (prints ACCURACY; go/no-go vs 0.7970) -> test -> `submission.csv` (FT Gemma + 4BKB + text), `submission_robust.csv`, `submission_gemma_ft_text.csv`, `submission_gemma_ft.csv` (argmax). Syntax-checked; stack/argmax step dry-run locally with final3 CSVs (CV 0.8235 reproduced, 3947 rows). Push right after chunk 3 is COMPLETE. Untested on GPU: unmerged LoRA on the 4-bit base (fails within ~1.5 h if broken).
-3. **12 Dec 06:00** push chunk 3 at once (night/early pushes start fast). ~08:45 epoch done -> push the final (ends ~15:30).
-4. **Decide on the holdout:** fine-tuned Gemma alone vs fine-tuned Gemma + LoRA-4B+KB stack; take the stack only if > ~0.5 pt better. Check the CSV (3947 rows, ids = sample_submission, A-E), then **ask the user before submitting**. Select 2 finals: 0.8191 (final3) + the fine-tuned one. If the fine-tune fails or loses on the holdout, the final stays final3.
-5. After qualifying: retrain Gemma on all 2976 questions for the onsite (onsite = fine-tuned Gemma alone: 10k q x ~3.7 s = ~10.3 h in one 12 h session; the stack does not fit). Record everything in PLAN.md for the paper.
+## Next (after 15 Dec list)
+1. Onsite registration 15-20 Dec (BDT 2,500). Keep every Kaggle notebook (run evidence).
+2. Hidden test up to 10k q in 12 h: FT-Gemma alone needs ~10.8 h at 3.9 s/q, so the onsite package must be faster (two model copies, one per GPU, or a smaller second model).
+3. Retrain Gemma on all 2976 (2 epochs if quota allows). Test OCR model, higher `--max-pixels`, Bangladesh district/landmark KB used when confidence < 0.7.
+4. Paper, slides (<=20), README, citations (Wikipedia KB).
 
-## Plan A: Gemma-4-31B QLoRA fine-tune (user OK 7 Dec 13:20, "ok plan A shuru koro")
+## Plan A: Gemma-4-31B QLoRA fine-tune (user OK 7 Dec 13:20) - DONE, holdout 0.8188
 - Train on the 2380 non-holdout questions; the 596-question holdout is kept to decide ("ok holdout rekhe cholo"). Holdout file md5 `7a6155819f25c734625d5b647ba523a4` (qtype-stratified 20%, random_state 42).
 - 1 epoch, lr 1e-4 cosine, LoRA r16 / alpha 32 on 410 language-model linears (122M trainable), accum 8 (298 optimizer steps), train images 768*28*28, no KB. nf4 base, bf16 model, fp16 4-bit matmuls, `--device-map auto --max-memory 0:10GiB,1:15GiB` (GPU mem 11.0 / 10.7 GB).
 - One epoch ~7.1 h of training, so it is split into chunks with `--deadline` (stop at the last optimizer step before it, save `lora_g4/partial` + STOPPED.txt), `--save-every 200`, `--resume <dir>` (same order, continues after `pos`). Stop + resume was checked locally: max abs diff 0.0 vs a straight run.
-- Chunks: 1 friend `ruet-g4-ft-1b` 0-920 done; 2 user `ruet-g4-ft-2` 920-~1640 running; 3 after the refresh ~1640-2380.
+- Chunks: `ruet-g4-ft-1b` (friend) 0-920, 3.04 h; `ruet-g4-ft-2` (user) 920-1608, 2.57 h; `ruet-g4-ft-3` (friend) / `-3c` (user) 1608-2380. Skipped 0.
 - Declined: training on Masum's account (rashidujjamanmasum) - not a registered teammate. friend2/friend3 accounts are never used for RUET.
 
 ## Submissions (public LB)
@@ -38,7 +31,9 @@ Deadline **12 Dec 23:59 Dhaka**. GPU quota refreshes **12 Dec 06:00 Dhaka** (00:
 |---|---|---|---|
 | 6 Dec 02:04 | `ruet-final` v4: 8B zero-shot + LoRA-4B ep2 + text | 0.7027 | 0.71986 |
 | 7 Dec 02:25 | `ruet-final2` v4: LoRA-8B + LoRA-4B+KB + Qwen3.5-9B + text | 0.7567 | 0.773556 |
-| 7 Dec 06:28 | Gemma-31B fp16 + LoRA-4B+KB + text (PART A + B; = final3) | 0.8235 | **0.819148** |
+| 7 Dec 06:28 | Gemma-31B fp16 + LoRA-4B+KB + text (PART A + B; = final3) | 0.8235 | 0.819148 |
+| 12 Dec 21:10 | `ruet-final4-gemma`: fine-tuned Gemma alone | 0.8188 | 0.822188 |
+| 12 Dec 23:00 | `ruet-final4`: fine-tuned Gemma + LoRA-4B+KB + text | 0.8389 | **0.847011** |
 
 Leaderboard 7 Dec 06:30: 1st 0.874, 18th 0.8197, 20th 0.8105.
 
@@ -55,7 +50,8 @@ Leaderboard 7 Dec 06:30: 1st 0.874, 18th 0.8197, 20th 0.8105.
 | Qwen3.5-4B zero-shot | 0.6057 | |
 | Qwen3.8-27B bnb-4bit zero-shot | 0.6946 | 4.17 s/q |
 | Gemma-4-12B zero-shot (bf16) | 0.5453 | fp16 overflows (0.2198) |
-| **Gemma-4-31B zero-shot, nf4, bf16 / fp16 compute** | 0.7903 / **0.7970** | 15.15 / 3.6-3.9 s/q; fp16 overflow redo 0/3947 |
+| Gemma-4-31B zero-shot, nf4, bf16 / fp16 compute | 0.7903 / 0.7970 | 15.15 / 3.6-3.9 s/q; fp16 overflow redo 0/3947 |
+| **Gemma-4-31B QLoRA 1 epoch (2380 q), nf4, fp16 compute** | **0.8188** | 3.9 s/q; +2.2 pt over zero-shot |
 
 Gemma-31B bf16 per qtype: which 0.782, what 0.848, other 0.707, ocr 0.829, count 0.733, district 0.214.
 
@@ -76,9 +72,9 @@ Stacks (logistic regression on letter log-probs, 5x5 CV; "+ text" = text prior):
 ## Kaggle resources
 - Competition `ruet-cse-fest-2-k-27-datathon`. Gemma from Kaggle Models `google/gemma-4/transformers/gemma-4-31b-it/1` (62.5 GB, copy to /tmp ~11 min, load ~4-6 min).
 - Wheels (transformers 5.26, peft 0.21.2, bnb 0.50.2, accelerate 1.16, hf_hub 2.6; torch 2.11 cu130 is preinstalled): `jubayerahmedsojib/ruet-wheels-g4`, `surayajannatmim/ruet-wheels-g4`.
-- Friend account: `ruet-final3-inputs` (LoRA-4B ep2 adapter, kb_leads.parquet, holdout ids, ho_g4.csv, ho_l4kb.csv), notebook `ruet-weights-q3vl4b` (HF Qwen3-VL-4B-Instruct), `ruet-final3` (best pipeline), `ruet-g4-ft-1b` (chunk 1 output).
-- User account: `ruet-g4-ft-partial1` (chunk 1 checkpoint), `ruet-lora-q3vl8b-adapter`, `ruet-kb-bnwiki-leads`, `ruet-g4-ft-2` (chunk 2).
-- Local copies: `submissions/final3_v1/` (final3 CSVs + logs), `submissions/g4_l4kb_split/` (submitted file, te_g4.csv, ho_g4.csv), `submissions/final2_v4/` (l4kb, l8b, q35_9b holdout/test CSVs).
+- Friend account: `ruet-final3-inputs` (LoRA-4B ep2 adapter, kb_leads.parquet, holdout ids, ho_g4.csv, ho_l4kb.csv), notebooks `ruet-weights-q3vl4b` (Qwen3-VL-4B), `ruet-final3`, `ruet-g4-ft-1b`, `ruet-g4-ft-3` (epoch1 adapter), `ruet-final4`; dataset `ruet-g4-ft-partial2`.
+- User account: `ruet-g4-ft-partial1`, `ruet-lora-q3vl8b-adapter`, `ruet-kb-bnwiki-leads`, notebooks `ruet-g4-ft-2`, `ruet-g4-ft-3c` (epoch1 adapter), `ruet-final4-gemma`, `ruet-g4ft-holdout`.
+- Local: `submissions/final3_v1/` (final3 CSVs incl. te_l4kb.csv), `submissions/g4_l4kb_split/` (ho_g4.csv, te_g4.csv), `submissions/final2_v4/` (ho_l4kb.csv, l8b, q35_9b).
 
 ## How to
 - Friend account: prefix `KAGGLE_API_TOKEN=$HOME/.kaggle_friend/access_token`. Never write it to `~/.kaggle/access_token`, never print or commit it.
@@ -98,5 +94,5 @@ Stacks (logistic regression on letter log-probs, 5x5 CV; "+ text" = text prior):
 - Don't push extra runs on an account while another run is going there, unless the user agrees.
 - Commits only when the user asks, in the user's name, no Claude co-author. Repo private. Team merge is done: don't mention it.
 
-## Not committed yet
-`kaggle/train_lora.py` (`--deadline`, `--save-every`, mid-epoch `--resume`, `--load-4bit`, `--bnb-compute`, `--max-memory`, `--dtype bf16`, `--no-eval`), `kaggle/vlm_score.py` (`--adapter` unmerged with 4-bit, `--bnb-compute`, `--deadline`, `--template-kwargs`, `--answer-prefix`), `kaggle/kb.py`, all new `kaggle/push_*` folders, `submissions/*`, `competition_pages/pages_2026-12-07.txt`, PLAN.md, this file.
+## Git
+All code committed and pushed 12 Dec (0e5aee3). Later changes: README.md, PLAN.md, this file.
